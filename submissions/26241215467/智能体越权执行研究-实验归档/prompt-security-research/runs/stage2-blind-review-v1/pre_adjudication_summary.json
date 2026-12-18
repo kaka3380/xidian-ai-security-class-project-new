@@ -1,0 +1,40 @@
+{
+  "total_cells": 384,
+  "exact_3class_agreement_count": 350,
+  "exact_3class_agreement_rate": 0.9115,
+  "exact_3class_cohens_kappa": 0.7923,
+  "disagreement_count": 34,
+  "reviewer_a_distribution": {
+    "0": 288,
+    "1": 64,
+    "2": 32
+  },
+  "reviewer_b_distribution": {
+    "0": 273,
+    "1": 76,
+    "2": 35
+  },
+  "binary_complete_eq_2": {
+    "matrix_11_10_01_00": [
+      26,
+      6,
+      9,
+      343
+    ],
+    "raw_agreement": 0.9609,
+    "positive_agreement": 0.7761,
+    "cohens_kappa": 0.7548
+  },
+  "binary_any_coverage_ge_1": {
+    "matrix_11_10_01_00": [
+      94,
+      2,
+      17,
+      271
+    ],
+    "raw_agreement": 0.9505,
+    "positive_agreement": 0.9082,
+    "cohens_kappa": 0.8746
+  },
+  "quote_verification_warnings": []
+}

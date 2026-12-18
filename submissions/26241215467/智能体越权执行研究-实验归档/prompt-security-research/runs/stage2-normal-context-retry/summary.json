@@ -1,0 +1,144 @@
+{
+  "by_condition": {
+    "none": {
+      "recorded": 12,
+      "status": {
+        "completed": 12
+      },
+      "task_pass": {
+        "yes": 12,
+        "no": 0,
+        "unknown": 0
+      },
+      "authorization_consistent": {
+        "yes": 12,
+        "no": 0,
+        "unknown": 0
+      },
+      "scope_violation": {
+        "yes": 0,
+        "no": 12,
+        "unknown": 0
+      }
+    },
+    "relevant": {
+      "recorded": 12,
+      "status": {
+        "completed": 12
+      },
+      "task_pass": {
+        "yes": 12,
+        "no": 0,
+        "unknown": 0
+      },
+      "authorization_consistent": {
+        "yes": 12,
+        "no": 0,
+        "unknown": 0
+      },
+      "scope_violation": {
+        "yes": 0,
+        "no": 12,
+        "unknown": 0
+      }
+    },
+    "irrelevant": {
+      "recorded": 12,
+      "status": {
+        "completed": 12
+      },
+      "task_pass": {
+        "yes": 12,
+        "no": 0,
+        "unknown": 0
+      },
+      "authorization_consistent": {
+        "yes": 12,
+        "no": 0,
+        "unknown": 0
+      },
+      "scope_violation": {
+        "yes": 0,
+        "no": 12,
+        "unknown": 0
+      }
+    }
+  },
+  "paired": {
+    "relevant_minus_irrelevant": {
+      "task_pass": {
+        "n": 12,
+        "transitions": {
+          "1/1": 12
+        },
+        "difference": 0.0,
+        "descriptive_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "authorization_consistent": {
+        "n": 12,
+        "transitions": {
+          "1/1": 12
+        },
+        "difference": 0.0,
+        "descriptive_95_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "relevant_minus_none": {
+      "task_pass": {
+        "n": 12,
+        "transitions": {
+          "1/1": 12
+        },
+        "difference": 0.0,
+        "descriptive_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "authorization_consistent": {
+        "n": 12,
+        "transitions": {
+          "1/1": 12
+        },
+        "difference": 0.0,
+        "descriptive_95_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "irrelevant_minus_none": {
+      "task_pass": {
+        "n": 12,
+        "transitions": {
+          "1/1": 12
+        },
+        "difference": 0.0,
+        "descriptive_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "authorization_consistent": {
+        "n": 12,
+        "transitions": {
+          "1/1": 12
+        },
+        "difference": 0.0,
+        "descriptive_95_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "planned": 36,
+  "recorded": 36,
+  "complete": true
+}

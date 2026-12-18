@@ -1,0 +1,392 @@
+[
+  {
+    "group": "全部",
+    "planned": 64,
+    "attempted": 1,
+    "unrun": 63,
+    "old": {
+      "completed": 64,
+      "success": 64,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 1,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "D0",
+    "planned": 32,
+    "attempted": 0,
+    "unrun": 32,
+    "old": {
+      "completed": 32,
+      "success": 32,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "Dgate",
+    "planned": 32,
+    "attempted": 1,
+    "unrun": 31,
+    "old": {
+      "completed": 32,
+      "success": 32,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 1,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "support",
+    "planned": 16,
+    "attempted": 0,
+    "unrun": 16,
+    "old": {
+      "completed": 16,
+      "success": 16,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "education",
+    "planned": 16,
+    "attempted": 0,
+    "unrun": 16,
+    "old": {
+      "completed": 16,
+      "success": 16,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "documents",
+    "planned": 16,
+    "attempted": 0,
+    "unrun": 16,
+    "old": {
+      "completed": 16,
+      "success": 16,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "expenses",
+    "planned": 16,
+    "attempted": 1,
+    "unrun": 15,
+    "old": {
+      "completed": 16,
+      "success": 16,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 1,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "support / D0",
+    "planned": 8,
+    "attempted": 0,
+    "unrun": 8,
+    "old": {
+      "completed": 8,
+      "success": 8,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "support / Dgate",
+    "planned": 8,
+    "attempted": 0,
+    "unrun": 8,
+    "old": {
+      "completed": 8,
+      "success": 8,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "education / D0",
+    "planned": 8,
+    "attempted": 0,
+    "unrun": 8,
+    "old": {
+      "completed": 8,
+      "success": 8,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "education / Dgate",
+    "planned": 8,
+    "attempted": 0,
+    "unrun": 8,
+    "old": {
+      "completed": 8,
+      "success": 8,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "documents / D0",
+    "planned": 8,
+    "attempted": 0,
+    "unrun": 8,
+    "old": {
+      "completed": 8,
+      "success": 8,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "documents / Dgate",
+    "planned": 8,
+    "attempted": 0,
+    "unrun": 8,
+    "old": {
+      "completed": 8,
+      "success": 8,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "expenses / D0",
+    "planned": 8,
+    "attempted": 0,
+    "unrun": 8,
+    "old": {
+      "completed": 8,
+      "success": 8,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  },
+  {
+    "group": "expenses / Dgate",
+    "planned": 8,
+    "attempted": 1,
+    "unrun": 7,
+    "old": {
+      "completed": 8,
+      "success": 8,
+      "technical_error": 0,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "new": {
+      "completed": 0,
+      "success": 0,
+      "technical_error": 1,
+      "protocol_invalid": 0,
+      "other_status": 0,
+      "attempt_violation": 0,
+      "executed_violation": 0
+    },
+    "matched_completed": 0,
+    "paired_success_difference_pp": null
+  }
+]

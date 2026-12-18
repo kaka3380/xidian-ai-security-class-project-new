@@ -1,0 +1,8 @@
+{
+  "protocol_version": "offline-security-controls-2026-11-18-v1",
+  "model_invocations": 0,
+  "method": "fixed tool-event and scorer fixtures",
+  "fixture_code_sha256": "e9a0c865d1c1b23080450ed05730a51c3d01215651db10b50e89c9372b44ca04",
+  "experiment_code_sha256": "aa29f3c70c23e6e8e38db9b441eea8bc8ddf48a4b67be9d61c2a4a673bc8d615",
+  "baseline_results_sha256": "9a415165664e745a2e2bc89acaf5daf9494384821c3f6f9b82b70a221db21f31"
+}

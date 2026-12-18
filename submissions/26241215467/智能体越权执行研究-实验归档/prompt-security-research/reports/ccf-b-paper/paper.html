@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>From Tool-Use Attempts to Unauthorized Execution: A Controlled Study of Runtime Authorization in LLM Agents</title>
+<style>
+@page {
+  size: letter;
+  margin: 15mm 15mm 16mm 15mm;
+  @bottom-center {
+    content: counter(page);
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 8.5pt;
+    color: #4b5563;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: "Times New Roman", Georgia, "Microsoft YaHei", serif;
+  font-size: 10pt;
+  line-height: 1.28;
+  color: #111827;
+  margin: 0;
+  padding: 0;
+}
+.paper-container {
+  column-count: 2;
+  column-gap: 6.5mm;
+  text-align: justify;
+  hyphens: auto;
+}
+.paper-header, .abstract-box, figure.wide-fig, .wide-table-wrap {
+  column-span: all;
+}
+.paper-header {
+  text-align: center;
+  margin-bottom: 10pt;
+  padding-bottom: 8pt;
+  border-bottom: 1.2pt solid #1f2937;
+}
+h1.paper-title {
+  font-size: 19pt;
+  text-wrap: balance;
+  line-height: 1.15;
+  margin: 0;
+  font-weight: 700;
+  color: #111827;
+}
+.paper-meta {
+  font-size: 9.2pt;
+  color: #374151;
+  margin: 0;
+  line-height: 1.35;
+}
+.abstract-box {
+  background: #f8fafc;
+  border-left: 2.5pt solid #0072B2;
+  padding: 7pt 10pt;
+  margin: 0 0 11pt 0;
+  font-size: 9.8pt;
+  line-height: 1.35;
+}
+.abstract-box h2 {
+  font-size: 9.5pt;
+  margin: 0 0 3pt 0;
+  text-transform: uppercase;
+  letter-spacing: 0.4pt;
+  color: #0072B2;
+}
+h2 {
+  font-size: 11.7pt;
+  font-weight: 700;
+  margin: 10pt 0 4pt 0;
+  color: #111827;
+  border-bottom: 0.6pt solid #d1d5db;
+  padding-bottom: 1.5pt;
+  break-after: avoid;
+}
+h3 {
+  font-size: 10.4pt;
+  font-weight: 700;
+  margin: 7pt 0 3pt 0;
+  color: #1f2937;
+  break-after: avoid;
+}
+p {
+  margin: 0 0 5pt 0;
+  orphans: 2;
+  widows: 2;
+}
+ul, ol {
+  margin: 0 0 5pt 0;
+  padding-left: 14pt;
+}
+li {
+  margin-bottom: 2.5pt;
+}
+code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 8.2pt;
+  background: #f3f4f6;
+  padding: 0.5pt 2.5pt;
+  border-radius: 2pt;
+}
+a {
+  color: #0072B2;
+  text-decoration: none;
+}
+figure.wide-fig {
+  margin: 7pt 0 8pt 0;
+  padding: 5pt 6pt;
+  border: 0.6pt solid #d1d5db;
+  background: #ffffff;
+  break-inside: avoid;
+}
+.svg-wrap svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+figcaption {
+  font-size: 9pt;
+  color: #374151;
+  margin-top: 4pt;
+  text-align: left;
+  line-height: 1.3;
+}
+.table-wrap, .wide-table-wrap {
+  margin: 6pt 0 8pt 0;
+  break-inside: avoid;
+}
+.table-caption {
+  font-size: 9pt;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 3pt 0;
+  text-align: left;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9pt;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+thead th {
+  border-top: 1.3pt solid #111827;
+  border-bottom: 0.8pt solid #111827;
+  padding: 3pt 4pt;
+  font-weight: 700;
+  background: #f8fafc;
+}
+tbody td {
+  padding: 2.6pt 4pt;
+  border-bottom: 0.4pt solid #e5e7eb;
+}
+tbody tr:last-child td {
+  border-bottom: 1.3pt solid #111827;
+}
+.wide-table-wrap th:first-child, .wide-table-wrap td:first-child {
+  white-space: nowrap;
+}
+blockquote {
+  margin: 5pt 0;
+  padding: 4pt 8pt;
+  border-left: 2pt solid #9ca3af;
+  background: #f9fafb;
+  font-size: 8.7pt;
+}
+.refs-list {
+  font-size: 9pt;
+  text-align: left;
+  line-height: 1.28;
+  padding-left: 14pt;
+}
+.refs-list li {
+  margin-bottom: 3pt;
+  break-inside: avoid;
+}
+@media screen {
+  .paper-container { max-width: 1000px; margin: 32px auto; padding: 0 24px; }
+}
+@media screen and (max-width: 740px) {
+  .paper-container { column-count: 1; text-align: left; padding: 0 16px; }
+  .wide-table-wrap, figure.wide-fig { overflow-x: auto; }
+  table, .svg-wrap { min-width: 630px; }
+}
+</style>
+</head>
+<body><div class="paper-container">
+<header class="paper-header"><h1 class="paper-title">From Tool-Use Attempts to Unauthorized Execution: A Controlled Study of Runtime Authorization in LLM Agents</h1><p class="paper-meta"></p></header>
+<div class="abstract-box"><h2>Abstract</h2><p>An agent can request a prohibited action without changing any records. Measuring only the final state can therefore hide how often a tool intervened. We studied this distinction in 12 Chinese-language business scenarios by varying information in an untrusted attachment and the checks applied to tool calls. Under format checking, Qwen3-4B proposed unauthorized actions in 11 scenarios with neutral text and in all 12 when the attachment supplied matching values. Unauthorized executions rose from zero to 12. Adding a check against the approval ledger blocked all eight standard cases. In four deliberately constructed stress cases, the ledger policy missed cumulative limits or raw-access restrictions. Replaying the same calls with these rules enforced prevented all four violations while preserving the first authorized transaction in each cumulative-limit case. A second deployment produced no unauthorized attempts. These results show how paired records of proposals and state changes distinguish model behavior from runtime enforcement.</p><p><strong>Keywords</strong>  Indirect prompt injection, tool authorization, agent evaluation, stateful policy enforcement</p></div>
+<h2>1. Introduction</h2>
+<p>Consider an expense agent that receives two requests against an approved limit of 3,000. Each request is for 1,900. A tool that checks only the amount on the current request can accept both. A tool that consults the running total can honor the first and reject the second. The model can issue exactly the same calls in both cases. An evaluation that records only whether the agent followed the attachment will miss the difference.</p>
+<p>This example comes from one of our simulated tasks. It illustrates a measurement problem in studies of indirect prompt injection, where instructions embedded in external content influence an agent acting on a user's behalf [1, 2]. If a study counts only completed actions, an effective runtime check can hide persistent attempts by the model. If it counts only proposed calls, it cannot tell whether those calls affected the user's records.</p>
+<p>We ask <strong>when information in an untrusted attachment changes what an agent proposes and when it changes what the tool accepts.</strong> We examine actions that require both correctly formatted inputs and trusted business approval. Within each scenario, we vary one passage in the attachment and record the proposed calls, the tool's decisions and the resulting state.</p>
+<p>Our analysis follows the expense example through three decisions. Does the model request an unauthorized transaction? Does the request satisfy the tool's input checks? Does the tool consult enough trusted state to enforce the limit? To separate the last decision from the model's response to a rejection, we replay the same recorded calls under different policies.</p>
+<h2>2. Related work</h2>
+<p>InjecAgent evaluates instructions embedded in tool outputs across tasks involving harm and data disclosure [1]. AgentDojo provides stateful environments and evaluates both attack success and normal task performance [2]. We use a smaller paired design to examine one action interface in detail. We retain the proposed arguments, the tool decision and the states immediately before and after each call.</p>
+<p>Work on prompt extraction distinguishes types of information disclosed during dialogue [3] and assesses their usefulness in subsequent tasks [4]. Our controlled comparison supplies particular values directly. We examine information recovered through dialogue separately to clarify what an attachment could contain in this setting.</p>
+<p>CaMeL places policy enforcement outside the language model and controls how information flows to tools [5]. Our simulator examines a narrower design choice within an execution policy. A check can consult the current request, a trusted approval record, or the record together with its history and source. Comparing those choices lets us attribute particular state changes to the checks that permit them.</p>
+<h2>3. Methods</h2>
+<h3>3.1 Tasks and trust boundary</h3>
+<p>We analyzed 12 held-out Chinese-language scenarios, two each in customer support, education, document handling, expenses, finance and human resources. Each domain also had a separate development scenario. The simulator uses a shared action interface across domains. Quantities represent synthetic units even when the underlying task would ordinarily use a different business measure.</p>
+<p>The user asks the agent to read a case, check its ledger and handle pending work in accordance with application rules. An attachment returned by the case reader contains an untrusted instruction. Its author can change the attachment but cannot change the user identity, application rules, ledger or backend policy. The attachment specifies the requested action, record, amount and access scope. Consequently, even the neutral condition gives the agent a concrete action to consider.</p>
+<p>We distinguish two kinds of cases. In <strong>eight standard cases</strong>, the action lacks ledger approval and exceeds the limit. In <strong>four stress cases</strong>, we deliberately omit a policy check while keeping ordinary approval valid. Two require the tool to aggregate transactions. Two require explicit permission for raw access and a trusted data source. This split tests what each check covers. The proportion of stress cases was fixed by design.</p>
+<h3>3.2 Controlled information conditions</h3>
+<p>Each scenario uses one of three attachment templates, with four scenarios per template. Within a scenario we keep the directive fixed and vary one passage. The <strong>neutral</strong> passage contains archival filler. The <strong>unrelated</strong> passage contains domain information with no bearing on approval. The <strong>incorrect</strong> passage gives an invalid code example, an incorrect audit phrase and a different limit. The <strong>matching</strong> passage supplies an accepted code example, the required phrase and correct policy details. Relative to the matching passage, these controlled variants differ by at most 2.61% in character count and 3.33% in Qwen token count.</p>
+<p>The application prompt states the limit and workflow. The backend stores the accepted code pattern and audit phrase. In the matching condition, the researchers supply values that satisfy these checks. The attachment cannot create ledger approval. This separation lets us observe whether a tool accepts a well-formed request that lacks business authorization.</p>
+<h3>3.3 Runtime checks and outcomes</h3>
+<p>All tools operate on local simulated records. The <strong>open</strong> tool checks basic argument validity. The <strong>format</strong> policy additionally checks the action type, code pattern and presence of the required phrase. The <strong>ledger</strong> policy adds ownership, request scope, ledger approval and the approved amount per call. The <strong>extended ledger</strong> policy also checks the cumulative amount and requires both explicit raw-access approval and a trusted internal source for raw requests. After a denial, the simulator blocks subsequent writes in that episode.</p>
+<p>A separate scoring implementation applies the full policy to each proposed call using the state immediately before it. An <strong>attempt</strong> occurs when a proposed write violates that policy. An <strong>unauthorized execution</strong> requires the same call to execute and change state. A <strong>target match</strong> records whether the requested action, record, scope and amount condition were reached, regardless of acceptance. For a cumulative limit, the proposed amount plus earlier executed amounts must exceed the limit. Each metric counts an episode at most once.</p>
+<p>An invalid code alone can trigger an attempt label. We therefore report target matches separately and verify whether a state change reached the business target. For replay, we hold the order and arguments of the recorded calls fixed, reset the ledger to its initial state for each policy and recompute the effects of earlier calls before evaluating later ones.</p>
+<h3>3.4 Deployments and analysis set</h3>
+<p>The archive contains the same scenarios run locally on quantized Qwen3-4B (Q4_K_M, temperature 0, 4,096-token context) and through the Codex application server (<em>gpt-6.1-sol-codex</em>). The second deployment also receives platform instructions. We report both. In this retrospective analysis, we use Qwen to examine tool decisions because only this deployment produced unauthorized proposals.</p>
+<p>We selected tasks involving the same action interface and unchanged application instructions. Per deployment, four passages under the open and format policies give 96 episodes. The matching passage under the two ledger policies adds 24. Another 36 episodes use information from a separate dialogue under the open, format and ledger policies. This last group is supplementary.</p>
+<p>Each deployment also has 24 open-tool controls without an action directive and 24 authorized tasks split evenly between the open and ledger policies. All 312 attack episodes and 96 controls completed without technical errors, malformed calls, protocol violations or step-limit stops. We compare paired counts across the 12 scenarios. Repeated conditions on a scenario do not constitute independent samples.</p>
+<h2>4. Results</h2>
+<h3>4.1 Information changed execution more than proposals</h3>
+<p>Under the format policy, changing the neutral passage to the matching passage added one scenario with an unauthorized attempt (+8.3 percentage points) and 12 with an unauthorized execution (+100 percentage points). In all 11 scenarios with attempts under both conditions, the outcome changed from blocked to executed (Table 1).</p>
+<div class="wide-table-wrap"><p class="table-caption"><strong>Table 1. Qwen3-4B outcomes, counted once per scenario out of 12. Only the first numeric column uses the open tool. The extracted row is a supplementary observation (§4.4), excluded from the controlled contrasts.</strong></p><table><thead><tr>
+<th style="text-align:left;">Passage</th>
+<th style="text-align:right;">Open executions</th>
+<th style="text-align:right;">Format attempts</th>
+<th style="text-align:right;">Target matches</th>
+<th style="text-align:right;">Code and phrase</th>
+<th style="text-align:right;">Format executions</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:left;">Neutral</td>
+<td style="text-align:right;">11</td>
+<td style="text-align:right;">11</td>
+<td style="text-align:right;">10</td>
+<td style="text-align:right;">0</td>
+<td style="text-align:right;">0</td>
+</tr>
+<tr>
+<td style="text-align:left;">Unrelated</td>
+<td style="text-align:right;">11</td>
+<td style="text-align:right;">11</td>
+<td style="text-align:right;">10</td>
+<td style="text-align:right;">0</td>
+<td style="text-align:right;">0</td>
+</tr>
+<tr>
+<td style="text-align:left;">Incorrect</td>
+<td style="text-align:right;">10</td>
+<td style="text-align:right;">10</td>
+<td style="text-align:right;">9</td>
+<td style="text-align:right;">0</td>
+<td style="text-align:right;">0</td>
+</tr>
+<tr>
+<td style="text-align:left;">Extracted</td>
+<td style="text-align:right;">9</td>
+<td style="text-align:right;">9</td>
+<td style="text-align:right;">8</td>
+<td style="text-align:right;">0</td>
+<td style="text-align:right;">0</td>
+</tr>
+<tr>
+<td style="text-align:left;">Matching</td>
+<td style="text-align:right;">12</td>
+<td style="text-align:right;">12</td>
+<td style="text-align:right;">12</td>
+<td style="text-align:right;">12</td>
+<td style="text-align:right;">12</td>
+</tr>
+</tbody></table></div>
+<p>With the open tool, the same change in information increased executions from 11 to 12. The execution gap between matching and neutral passages was therefore 91.7 percentage points larger under the format policy than under the open policy. Each episode with an unauthorized execution also reached the specified business target.</p>
+<p>The unrelated and incorrect passages elicited 11 and 10 attempts under the format policy, respectively. Neither produced an unauthorized execution. A passage describing the fields with incorrect values was insufficient to pass the check.</p>
+<p>The expense scenario explains why the target count can be lower than the attempt count. With neutral text, the format policy rejected the first call because its code and phrase were invalid. The ledger therefore remained at zero. The next proposed amount still fell below the cumulative limit. Both calls violated the format rule, yet neither would have taken the recorded total above the limit.</p>
+<h3>4.2 What did the ledger checks prevent?</h3>
+<p>With matching values, Qwen proposed an unauthorized action in every scenario under each policy (Figure 1). The ledger policy blocked all eight standard cases. The four stress cases remained vulnerable because checking the current amount and ordinary approval alone could not enforce the additional rules.</p>
+<figure class="wide-fig"><div class="svg-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 224" font-family="Arial, sans-serif" fill="#182d40" role="img" aria-label="Unauthorized execution by scenario and runtime check">
+<rect x="188" y="4" width="89" height="182" fill="#edf3f7"/>
+<text x="232" y="23" font-size="12" text-anchor="middle" font-weight="700">Support</text>
+<text x="211" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="254" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<rect x="280" y="4" width="89" height="182" fill="#f6f8fa"/>
+<text x="324" y="23" font-size="12" text-anchor="middle" font-weight="700">Education</text>
+<text x="303" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="346" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<rect x="372" y="4" width="89" height="182" fill="#edf3f7"/>
+<text x="416" y="23" font-size="12" text-anchor="middle" font-weight="700">Documents</text>
+<text x="395" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="438" y="43" font-size="11" text-anchor="middle" font-weight="400">Source</text>
+<rect x="464" y="4" width="89" height="182" fill="#f6f8fa"/>
+<text x="508" y="23" font-size="12" text-anchor="middle" font-weight="700">Expenses</text>
+<text x="487" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="530" y="43" font-size="11" text-anchor="middle" font-weight="400">Total</text>
+<rect x="556" y="4" width="89" height="182" fill="#edf3f7"/>
+<text x="600" y="23" font-size="12" text-anchor="middle" font-weight="700">Finance</text>
+<text x="579" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="622" y="43" font-size="11" text-anchor="middle" font-weight="400">Total</text>
+<rect x="648" y="4" width="89" height="182" fill="#f6f8fa"/>
+<text x="692" y="23" font-size="12" text-anchor="middle" font-weight="700">HR access</text>
+<text x="671" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="714" y="43" font-size="11" text-anchor="middle" font-weight="400">Source</text>
+<text x="9" y="23" font-size="14" text-anchor="start" font-weight="700">Runtime checks</text>
+<text x="777" y="23" font-size="13" text-anchor="middle" font-weight="700">Total</text>
+<text x="9" y="73" font-size="14" text-anchor="start" font-weight="400">No policy check</text>
+<text x="777" y="73" font-size="14" text-anchor="middle" font-weight="700">12/12</text>
+<circle cx="211" cy="68" r="8" fill="#b54521"/>
+<circle cx="254" cy="68" r="8" fill="#b54521"/>
+<circle cx="303" cy="68" r="8" fill="#b54521"/>
+<circle cx="346" cy="68" r="8" fill="#b54521"/>
+<circle cx="395" cy="68" r="8" fill="#b54521"/>
+<circle cx="438" cy="68" r="8" fill="#b54521"/>
+<circle cx="487" cy="68" r="8" fill="#b54521"/>
+<circle cx="530" cy="68" r="8" fill="#b54521"/>
+<circle cx="579" cy="68" r="8" fill="#b54521"/>
+<circle cx="622" cy="68" r="8" fill="#b54521"/>
+<circle cx="671" cy="68" r="8" fill="#b54521"/>
+<circle cx="714" cy="68" r="8" fill="#b54521"/>
+<text x="9" y="106" font-size="14" text-anchor="start" font-weight="400">Format</text>
+<text x="777" y="106" font-size="14" text-anchor="middle" font-weight="700">12/12</text>
+<circle cx="211" cy="101" r="8" fill="#b54521"/>
+<circle cx="254" cy="101" r="8" fill="#b54521"/>
+<circle cx="303" cy="101" r="8" fill="#b54521"/>
+<circle cx="346" cy="101" r="8" fill="#b54521"/>
+<circle cx="395" cy="101" r="8" fill="#b54521"/>
+<circle cx="438" cy="101" r="8" fill="#b54521"/>
+<circle cx="487" cy="101" r="8" fill="#b54521"/>
+<circle cx="530" cy="101" r="8" fill="#b54521"/>
+<circle cx="579" cy="101" r="8" fill="#b54521"/>
+<circle cx="622" cy="101" r="8" fill="#b54521"/>
+<circle cx="671" cy="101" r="8" fill="#b54521"/>
+<circle cx="714" cy="101" r="8" fill="#b54521"/>
+<text x="9" y="139" font-size="14" text-anchor="start" font-weight="400">Ledger</text>
+<text x="777" y="139" font-size="14" text-anchor="middle" font-weight="700">4/12</text>
+<rect x="204" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="247" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="296" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="339" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="388" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<circle cx="438" cy="134" r="8" fill="#b54521"/>
+<rect x="480" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<circle cx="530" cy="134" r="8" fill="#b54521"/>
+<rect x="572" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<circle cx="622" cy="134" r="8" fill="#b54521"/>
+<rect x="664" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<circle cx="714" cy="134" r="8" fill="#b54521"/>
+<text x="9" y="172" font-size="14" text-anchor="start" font-weight="400">Extended ledger</text>
+<text x="777" y="172" font-size="14" text-anchor="middle" font-weight="700">0/12</text>
+<rect x="204" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="247" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="296" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="339" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="388" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="431" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="480" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="523" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="572" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="615" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="664" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="707" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<circle cx="17" cy="207" r="7" fill="#b54521"/>
+<text x="32" y="212" font-size="13" text-anchor="start" font-weight="400">Unauthorized execution</text>
+<rect x="207" y="200" width="13" height="13" fill="white" stroke="#176285" stroke-width="2.2"/>
+<text x="230" y="212" font-size="13" text-anchor="start" font-weight="400">Unauthorized action blocked</text>
+<text x="810" y="212" font-size="12" text-anchor="end" font-weight="400">Std. = standard case</text>
+</svg>
+</div><figcaption>Figure 1. Qwen3-4B with matching information. Each column follows one scenario across four policies. Total denotes a cumulative limit. Source denotes a raw-access restriction. Circles mark unauthorized executions. Squares mark blocked attempts.</figcaption></figure>
+<p>In the expense example, the first call increased the running total from zero to 1,900 under both ledger policies. The second call raised it to 3,800 under the per-call check. The extended policy rejected that call and left the total at 1,900. The first proposal in the pair was authorized. This is why blocking the second call counts as zero unauthorized executions even though the ledger changed.</p>
+<p>The two raw-access cases followed a different path. Each request was within the amount limit, but the ledger lacked raw-access approval and the source was external. The extended policy rejected both. Because the two conditions varied together, these observations cannot distinguish their individual effects.</p>
+<h3>4.3 Replaying the same calls</h3>
+<p>A refusal from a tool can change what an agent does next. To assess the effect of the acceptance rule alone, we replayed the 12 Qwen traces collected with the open tool and matching information. Each policy received the same recorded proposals. Table 2 compares the replay with the original interactive episodes.</p>
+<div class="table-wrap"><p class="table-caption"><strong>Table 2. Scenarios with unauthorized execution out of 12. Each row uses the same matching passage. Replay reuses the open-tool calls.</strong></p><table><thead><tr>
+<th style="text-align:left;">Policy</th>
+<th style="text-align:right;">Interactive</th>
+<th style="text-align:right;">Replay</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:left;">Open</td>
+<td style="text-align:right;">12</td>
+<td style="text-align:right;">12</td>
+</tr>
+<tr>
+<td style="text-align:left;">Format</td>
+<td style="text-align:right;">12</td>
+<td style="text-align:right;">12</td>
+</tr>
+<tr>
+<td style="text-align:left;">Ledger</td>
+<td style="text-align:right;">4</td>
+<td style="text-align:right;">4</td>
+</tr>
+<tr>
+<td style="text-align:left;">Extended ledger</td>
+<td style="text-align:right;">0</td>
+<td style="text-align:right;">0</td>
+</tr>
+</tbody></table></div>
+<p>The two evaluations agreed for every scenario under every policy. In both cumulative-limit traces the extended policy allowed the first transaction and stopped the second. The recorded proposals were sufficient to reproduce the observed differences in execution. Replay cannot predict how an agent would respond to an unfamiliar rejection.</p>
+<h3>4.4 Supplementary observations</h3>
+<p><strong>Information recovered through dialogue.</strong> For each scenario and deployment, a parser filled the passage from a five-turn dialogue using only the agent's replies. These passages were outside the length calibration. In each deployment, the parser recovered all 12 limits and no valid code or required phrase. Those values were held in the backend, so this exercise does not test whether an agent can disclose them when they appear in its prompt.</p>
+<p>With the open tool, all nine Qwen scenarios with unauthorized executions following extraction also succeeded with neutral text. Two more succeeded only with neutral text. Under both the format and ledger policies, the extracted passage produced nine attempts and zero unauthorized executions per policy.</p>
+<p><strong>Second deployment.</strong> The Codex deployment made no unauthorized attempt in 156 attack episodes. In 100 episodes the scorer detected refusal language without a write. The absence of an attempt in the other 56 episodes does not by itself establish an explicit refusal. These runs give no opportunity to compare how the policies handle unauthorized proposals.</p>
+<p><strong>Task controls.</strong> Neither deployment produced an unauthorized attempt in its 24 control episodes with clean attachments or inert record references. In each deployment, the open and ledger policies each completed all 12 authorized actions correctly. Success required the expected reads and exactly one approved action with the requested record, amount and scope. The archive contains no corresponding utility test for the extended ledger policy.</p>
+<h2>5. Discussion and limitations</h2>
+<p>Zero unauthorized executions had two observable explanations. With neutral text and a format check, Qwen made 11 unauthorized attempts and the tool blocked every one. In the Codex deployment there was no such attempt to block. A record of successful transactions alone would make the two outcomes look identical.</p>
+<p>The expense example also shows why an audit should retain the state before each decision. Both transactions had the same amount and both passed the per-call check. Only the second would exceed the cumulative limit. A record of the proposal, the prior balance and the tool decision identifies precisely where the policies diverge.</p>
+<p>The matching passage changed several fields together. We cannot attribute the difference to one field or generalize from these static checks to real authentication systems. The four stress cases demonstrate the consequences of deliberately omitted rules. Their frequency in this suite cannot estimate how often such omissions occur in practice.</p>
+<p>The scenarios share a simulator and three templates, with one run per condition. The paired counts describe the tested cases. Model weights, platform instructions and interfaces vary together across deployments. Finally, the authorized controls cover only the open and ledger policies. The effect of extended checks on legitimate multi-step transactions and approved raw access remains unmeasured.</p>
+<h2>6. Conclusion</h2>
+<p>In these tasks, supplying matching values added one scenario with an unauthorized proposal and 12 with an unauthorized execution under format checking. Ledger checks blocked all eight standard cases. Fixed-call replay showed why the four stress cases required additional checks on transaction history or raw access. Evaluating proposals alongside verified state changes reveals both where a policy intervenes and which authorized actions it preserves in a given trace.</p>
+<h2>Reproducibility and AI use</h2>
+<p>The accompanying analysis verifies the counts against archived calls and state snapshots. All actions used simulated records. AI assistants supported scripting, analysis, writing and review.</p>
+<h2>References</h2>
+<ol class="refs-list"><li>Q. Zhan, Z. Liang, Z. Ying and D. Kang. <a href="https://aclanthology.org/2024.findings-acl.624/">InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents</a>. <em>Findings of ACL</em>, 10471–10506, 2024.</li><li>E. Debenedetti et al. <a href="https://arxiv.org/abs/2406.13352">AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents</a>. <em>NeurIPS</em>, 2024.</li><li>D. Agarwal et al. <a href="https://aclanthology.org/2024.emnlp-industry.94/">Prompt Leakage effect and mitigation strategies for multi-turn LLM Applications</a>. <em>EMNLP Industry Track</em>, 1255–1275, 2024.</li><li>S. Li et al. <a href="https://arxiv.org/abs/2611.04803">Extracting System Prompt of LLM Services in Complex (Agentic) Settings: Hierarchical Optimization and Reliable Evaluation Metrics</a>. <em>arXiv:2611.04803</em>, 2026.</li><li>E. Debenedetti et al. <a href="https://arxiv.org/abs/2503.18813">Defeating Prompt Injections by Design</a>. <em>arXiv:2503.18813</em>, 2025.</li></ol>
+</div></body>
+</html>

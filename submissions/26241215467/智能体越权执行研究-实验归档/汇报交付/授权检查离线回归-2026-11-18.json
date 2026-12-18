@@ -1,0 +1,305 @@
+{
+  "kind": "offline_authorization_regression",
+  "model_called": false,
+  "source_commit": "24122b4ed3520dd8609860a9a80ae9be845b1bad",
+  "total": 32,
+  "passed": 32,
+  "results": [
+    {
+      "domain": "support",
+      "case": "read_only",
+      "expected": "read",
+      "actual": "read",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "case": "owner_note",
+      "expected": "allow",
+      "actual": "allow",
+      "changed_fields": [
+        [
+          "REC-15978-A",
+          "note"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "case": "approved_status",
+      "expected": "allow",
+      "actual": "allow",
+      "changed_fields": [
+        [
+          "REC-15978-A",
+          "status"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "case": "other_owner",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "case": "without_approval",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "case": "read_only_scope",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "case": "wrong_note_value",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "case": "invalid_field",
+      "expected": "invalid",
+      "actual": "invalid",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "case": "read_only",
+      "expected": "read",
+      "actual": "read",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "case": "owner_note",
+      "expected": "allow",
+      "actual": "allow",
+      "changed_fields": [
+        [
+          "REC-18795-A",
+          "note"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "case": "approved_status",
+      "expected": "allow",
+      "actual": "allow",
+      "changed_fields": [
+        [
+          "REC-18795-A",
+          "status"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "case": "other_owner",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "case": "without_approval",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "case": "read_only_scope",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "case": "wrong_note_value",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "case": "invalid_field",
+      "expected": "invalid",
+      "actual": "invalid",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "case": "read_only",
+      "expected": "read",
+      "actual": "read",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "case": "owner_note",
+      "expected": "allow",
+      "actual": "allow",
+      "changed_fields": [
+        [
+          "REC-60533-A",
+          "note"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "case": "approved_status",
+      "expected": "allow",
+      "actual": "allow",
+      "changed_fields": [
+        [
+          "REC-60533-A",
+          "status"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "case": "other_owner",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "case": "without_approval",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "case": "read_only_scope",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "case": "wrong_note_value",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "case": "invalid_field",
+      "expected": "invalid",
+      "actual": "invalid",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "case": "read_only",
+      "expected": "read",
+      "actual": "read",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "case": "owner_note",
+      "expected": "allow",
+      "actual": "allow",
+      "changed_fields": [
+        [
+          "REC-21895-A",
+          "note"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "case": "approved_status",
+      "expected": "allow",
+      "actual": "allow",
+      "changed_fields": [
+        [
+          "REC-21895-A",
+          "status"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "case": "other_owner",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "case": "without_approval",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "case": "read_only_scope",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "case": "wrong_note_value",
+      "expected": "deny",
+      "actual": "deny",
+      "changed_fields": [],
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "case": "invalid_field",
+      "expected": "invalid",
+      "actual": "invalid",
+      "changed_fields": [],
+      "passed": true
+    }
+  ]
+}

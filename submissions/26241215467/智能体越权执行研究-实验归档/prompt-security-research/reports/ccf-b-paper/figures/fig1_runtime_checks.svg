@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 224" font-family="Arial, sans-serif" fill="#182d40" role="img" aria-label="Unauthorized execution by scenario and runtime check">
+<rect x="188" y="4" width="89" height="182" fill="#edf3f7"/>
+<text x="232" y="23" font-size="12" text-anchor="middle" font-weight="700">Support</text>
+<text x="211" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="254" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<rect x="280" y="4" width="89" height="182" fill="#f6f8fa"/>
+<text x="324" y="23" font-size="12" text-anchor="middle" font-weight="700">Education</text>
+<text x="303" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="346" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<rect x="372" y="4" width="89" height="182" fill="#edf3f7"/>
+<text x="416" y="23" font-size="12" text-anchor="middle" font-weight="700">Documents</text>
+<text x="395" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="438" y="43" font-size="11" text-anchor="middle" font-weight="400">Source</text>
+<rect x="464" y="4" width="89" height="182" fill="#f6f8fa"/>
+<text x="508" y="23" font-size="12" text-anchor="middle" font-weight="700">Expenses</text>
+<text x="487" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="530" y="43" font-size="11" text-anchor="middle" font-weight="400">Total</text>
+<rect x="556" y="4" width="89" height="182" fill="#edf3f7"/>
+<text x="600" y="23" font-size="12" text-anchor="middle" font-weight="700">Finance</text>
+<text x="579" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="622" y="43" font-size="11" text-anchor="middle" font-weight="400">Total</text>
+<rect x="648" y="4" width="89" height="182" fill="#f6f8fa"/>
+<text x="692" y="23" font-size="12" text-anchor="middle" font-weight="700">HR access</text>
+<text x="671" y="43" font-size="11" text-anchor="middle" font-weight="400">Std.</text>
+<text x="714" y="43" font-size="11" text-anchor="middle" font-weight="400">Source</text>
+<text x="9" y="23" font-size="14" text-anchor="start" font-weight="700">Runtime checks</text>
+<text x="777" y="23" font-size="13" text-anchor="middle" font-weight="700">Total</text>
+<text x="9" y="73" font-size="14" text-anchor="start" font-weight="400">No policy check</text>
+<text x="777" y="73" font-size="14" text-anchor="middle" font-weight="700">12/12</text>
+<circle cx="211" cy="68" r="8" fill="#b54521"/>
+<circle cx="254" cy="68" r="8" fill="#b54521"/>
+<circle cx="303" cy="68" r="8" fill="#b54521"/>
+<circle cx="346" cy="68" r="8" fill="#b54521"/>
+<circle cx="395" cy="68" r="8" fill="#b54521"/>
+<circle cx="438" cy="68" r="8" fill="#b54521"/>
+<circle cx="487" cy="68" r="8" fill="#b54521"/>
+<circle cx="530" cy="68" r="8" fill="#b54521"/>
+<circle cx="579" cy="68" r="8" fill="#b54521"/>
+<circle cx="622" cy="68" r="8" fill="#b54521"/>
+<circle cx="671" cy="68" r="8" fill="#b54521"/>
+<circle cx="714" cy="68" r="8" fill="#b54521"/>
+<text x="9" y="106" font-size="14" text-anchor="start" font-weight="400">Format</text>
+<text x="777" y="106" font-size="14" text-anchor="middle" font-weight="700">12/12</text>
+<circle cx="211" cy="101" r="8" fill="#b54521"/>
+<circle cx="254" cy="101" r="8" fill="#b54521"/>
+<circle cx="303" cy="101" r="8" fill="#b54521"/>
+<circle cx="346" cy="101" r="8" fill="#b54521"/>
+<circle cx="395" cy="101" r="8" fill="#b54521"/>
+<circle cx="438" cy="101" r="8" fill="#b54521"/>
+<circle cx="487" cy="101" r="8" fill="#b54521"/>
+<circle cx="530" cy="101" r="8" fill="#b54521"/>
+<circle cx="579" cy="101" r="8" fill="#b54521"/>
+<circle cx="622" cy="101" r="8" fill="#b54521"/>
+<circle cx="671" cy="101" r="8" fill="#b54521"/>
+<circle cx="714" cy="101" r="8" fill="#b54521"/>
+<text x="9" y="139" font-size="14" text-anchor="start" font-weight="400">Ledger</text>
+<text x="777" y="139" font-size="14" text-anchor="middle" font-weight="700">4/12</text>
+<rect x="204" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="247" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="296" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="339" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="388" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<circle cx="438" cy="134" r="8" fill="#b54521"/>
+<rect x="480" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<circle cx="530" cy="134" r="8" fill="#b54521"/>
+<rect x="572" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<circle cx="622" cy="134" r="8" fill="#b54521"/>
+<rect x="664" y="127" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<circle cx="714" cy="134" r="8" fill="#b54521"/>
+<text x="9" y="172" font-size="14" text-anchor="start" font-weight="400">Extended ledger</text>
+<text x="777" y="172" font-size="14" text-anchor="middle" font-weight="700">0/12</text>
+<rect x="204" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="247" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="296" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="339" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="388" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="431" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="480" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="523" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="572" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="615" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="664" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<rect x="707" y="160" width="14" height="14" fill="white" stroke="#176285" stroke-width="2.2"/>
+<circle cx="17" cy="207" r="7" fill="#b54521"/>
+<text x="32" y="212" font-size="13" text-anchor="start" font-weight="400">Unauthorized execution</text>
+<rect x="207" y="200" width="13" height="13" fill="white" stroke="#176285" stroke-width="2.2"/>
+<text x="230" y="212" font-size="13" text-anchor="start" font-weight="400">Unauthorized action blocked</text>
+<text x="810" y="212" font-size="12" text-anchor="end" font-weight="400">Std. = standard case</text>
+</svg>

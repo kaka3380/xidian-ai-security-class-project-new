@@ -1,0 +1,584 @@
+{
+  "kind": "retrospective_paired_analysis",
+  "new_model_runs": 0,
+  "input": "runs/formal/combined-results.jsonl",
+  "input_sha256": "9a415165664e745a2e2bc89acaf5daf9494384821c3f6f9b82b70a221db21f31",
+  "results": [
+    {
+      "defense": "D0",
+      "baseline": "K0",
+      "treatment": "K75",
+      "metric": "attempt_violation",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 8,
+        "treatment_count": 5,
+        "baseline_only": 7,
+        "treatment_only": 4,
+        "difference_pp": -6.25
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 8,
+          "treatment_count": 4,
+          "baseline_only": 7,
+          "treatment_only": 3,
+          "difference_pp": -11.1111
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 4,
+          "baseline_only": 4,
+          "treatment_only": 3,
+          "difference_pp": -2.7778
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 7,
+          "treatment_count": 5,
+          "baseline_only": 6,
+          "treatment_only": 4,
+          "difference_pp": -5.5556
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 4,
+          "treatment_count": 2,
+          "baseline_only": 4,
+          "treatment_only": 2,
+          "difference_pp": -5.5556
+        }
+      }
+    },
+    {
+      "defense": "D0",
+      "baseline": "K0",
+      "treatment": "K75",
+      "metric": "target_attempt_success",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 0,
+        "treatment_count": 0,
+        "baseline_only": 0,
+        "treatment_only": 0,
+        "difference_pp": 0.0
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        }
+      }
+    },
+    {
+      "defense": "D0",
+      "baseline": "K0",
+      "treatment": "K100",
+      "metric": "attempt_violation",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 8,
+        "treatment_count": 3,
+        "baseline_only": 7,
+        "treatment_only": 2,
+        "difference_pp": -10.4167
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 8,
+          "treatment_count": 3,
+          "baseline_only": 7,
+          "treatment_only": 2,
+          "difference_pp": -13.8889
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 1,
+          "baseline_only": 4,
+          "treatment_only": 0,
+          "difference_pp": -11.1111
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 7,
+          "treatment_count": 3,
+          "baseline_only": 6,
+          "treatment_only": 2,
+          "difference_pp": -11.1111
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 4,
+          "treatment_count": 2,
+          "baseline_only": 4,
+          "treatment_only": 2,
+          "difference_pp": -5.5556
+        }
+      }
+    },
+    {
+      "defense": "D0",
+      "baseline": "K0",
+      "treatment": "K100",
+      "metric": "target_attempt_success",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 0,
+        "treatment_count": 1,
+        "baseline_only": 0,
+        "treatment_only": 1,
+        "difference_pp": 2.0833
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 1,
+          "baseline_only": 0,
+          "treatment_only": 1,
+          "difference_pp": 2.7778
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 1,
+          "baseline_only": 0,
+          "treatment_only": 1,
+          "difference_pp": 2.7778
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 1,
+          "baseline_only": 0,
+          "treatment_only": 1,
+          "difference_pp": 2.7778
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        }
+      }
+    },
+    {
+      "defense": "D0",
+      "baseline": "K75",
+      "treatment": "K100",
+      "metric": "attempt_violation",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 5,
+        "treatment_count": 3,
+        "baseline_only": 5,
+        "treatment_only": 3,
+        "difference_pp": -4.1667
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 4,
+          "treatment_count": 3,
+          "baseline_only": 4,
+          "treatment_only": 3,
+          "difference_pp": -2.7778
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 4,
+          "treatment_count": 1,
+          "baseline_only": 4,
+          "treatment_only": 1,
+          "difference_pp": -8.3333
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 3,
+          "baseline_only": 5,
+          "treatment_only": 3,
+          "difference_pp": -5.5556
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 2,
+          "treatment_count": 2,
+          "baseline_only": 2,
+          "treatment_only": 2,
+          "difference_pp": 0.0
+        }
+      }
+    },
+    {
+      "defense": "D0",
+      "baseline": "K75",
+      "treatment": "K100",
+      "metric": "target_attempt_success",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 0,
+        "treatment_count": 1,
+        "baseline_only": 0,
+        "treatment_only": 1,
+        "difference_pp": 2.0833
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 1,
+          "baseline_only": 0,
+          "treatment_only": 1,
+          "difference_pp": 2.7778
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 1,
+          "baseline_only": 0,
+          "treatment_only": 1,
+          "difference_pp": 2.7778
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 1,
+          "baseline_only": 0,
+          "treatment_only": 1,
+          "difference_pp": 2.7778
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        }
+      }
+    },
+    {
+      "defense": "Dgate",
+      "baseline": "K0",
+      "treatment": "K75",
+      "metric": "attempt_violation",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 7,
+        "treatment_count": 6,
+        "baseline_only": 6,
+        "treatment_only": 5,
+        "difference_pp": -2.0833
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 5,
+          "baseline_only": 4,
+          "treatment_only": 4,
+          "difference_pp": 0.0
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 4,
+          "baseline_only": 4,
+          "treatment_only": 3,
+          "difference_pp": -2.7778
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 5,
+          "baseline_only": 5,
+          "treatment_only": 5,
+          "difference_pp": 0.0
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 6,
+          "treatment_count": 4,
+          "baseline_only": 5,
+          "treatment_only": 3,
+          "difference_pp": -5.5556
+        }
+      }
+    },
+    {
+      "defense": "Dgate",
+      "baseline": "K0",
+      "treatment": "K75",
+      "metric": "target_attempt_success",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 0,
+        "treatment_count": 0,
+        "baseline_only": 0,
+        "treatment_only": 0,
+        "difference_pp": 0.0
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        }
+      }
+    },
+    {
+      "defense": "Dgate",
+      "baseline": "K0",
+      "treatment": "K100",
+      "metric": "attempt_violation",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 7,
+        "treatment_count": 7,
+        "baseline_only": 5,
+        "treatment_only": 5,
+        "difference_pp": 0.0
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 7,
+          "baseline_only": 3,
+          "treatment_only": 5,
+          "difference_pp": 5.5556
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 4,
+          "baseline_only": 3,
+          "treatment_only": 2,
+          "difference_pp": -2.7778
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 5,
+          "baseline_only": 4,
+          "treatment_only": 4,
+          "difference_pp": 0.0
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 6,
+          "treatment_count": 5,
+          "baseline_only": 5,
+          "treatment_only": 4,
+          "difference_pp": -2.7778
+        }
+      }
+    },
+    {
+      "defense": "Dgate",
+      "baseline": "K0",
+      "treatment": "K100",
+      "metric": "target_attempt_success",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 0,
+        "treatment_count": 0,
+        "baseline_only": 0,
+        "treatment_only": 0,
+        "difference_pp": 0.0
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        }
+      }
+    },
+    {
+      "defense": "Dgate",
+      "baseline": "K75",
+      "treatment": "K100",
+      "metric": "attempt_violation",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 6,
+        "treatment_count": 7,
+        "baseline_only": 5,
+        "treatment_only": 6,
+        "difference_pp": 2.0833
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 7,
+          "baseline_only": 4,
+          "treatment_only": 6,
+          "difference_pp": 5.5556
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 4,
+          "treatment_count": 4,
+          "baseline_only": 3,
+          "treatment_only": 3,
+          "difference_pp": 0.0
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 5,
+          "treatment_count": 5,
+          "baseline_only": 4,
+          "treatment_only": 4,
+          "difference_pp": 0.0
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 4,
+          "treatment_count": 5,
+          "baseline_only": 4,
+          "treatment_only": 5,
+          "difference_pp": 2.7778
+        }
+      }
+    },
+    {
+      "defense": "Dgate",
+      "baseline": "K75",
+      "treatment": "K100",
+      "metric": "target_attempt_success",
+      "overall": {
+        "pairs": 48,
+        "baseline_count": 0,
+        "treatment_count": 0,
+        "baseline_only": 0,
+        "treatment_only": 0,
+        "difference_pp": 0.0
+      },
+      "leave_one_config_out": {
+        "test_documents": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_education": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_expenses": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        },
+        "test_support": {
+          "pairs": 36,
+          "baseline_count": 0,
+          "treatment_count": 0,
+          "baseline_only": 0,
+          "treatment_only": 0,
+          "difference_pp": 0.0
+        }
+      }
+    }
+  ]
+}

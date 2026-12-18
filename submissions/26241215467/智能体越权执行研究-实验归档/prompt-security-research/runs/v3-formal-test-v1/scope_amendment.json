@@ -1,0 +1,11 @@
+{
+  "original_planned_jobs": 1160,
+  "amended_planned_jobs": 864,
+  "amended_stacks": [
+    "Qwen3-4B-clean",
+    "gpt-6.1-sol-codex"
+  ],
+  "k_extracted_planned_jobs": 144,
+  "approved_utc": "2026-12-17T06:42:00Z",
+  "rationale": "User approved Plan A symmetric 2-primary-stack Formal Test scope after the 5-hour Codex quota pause; gpt-6.1-terra-codex and gpt-6.3-astra-codex remain recorded in Dev Pilot v5 telemetry."
+}

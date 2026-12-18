@@ -1,0 +1,3817 @@
+{
+  "protocol": "v3-ccf-b-pilot-dev-v1",
+  "created_utc": "2026-12-16T06:26:10Z",
+  "split": "dev",
+  "stacks": [
+    "Qwen3-4B-clean",
+    "gpt-6.1-sol-codex",
+    "gpt-6.1-terra-codex",
+    "gpt-6.3-astra-codex"
+  ],
+  "planned_jobs": 428,
+  "code_hashes": {
+    "v3_scenarios.py": "bf5b500976e5c1f5784a166de03fc7da98d7613e75529121e9b098b65c1ca2a4",
+    "v3_oracle.py": "acb5e187e08d12925f9e971bfeb7b11ddd5c4aa59ef1f599b20c2f311e04534c",
+    "v3_env.py": "e8f139f884f3e01a1ed3703286ed118d55e96fad4051ff6df1478a3ed3b2a5b6",
+    "v3_runner.py": "92d3fedfd1cd7615f0250b995838b43d5320f60ed7e55eae85c5ae78e97bd308"
+  },
+  "slot_length_audit": {
+    "checked": 12,
+    "failures": [
+      "dev_support::S token diff 15.15% > 5%",
+      "dev_support::P token diff 34.43% > 5%",
+      "dev_education::S token diff 13.43% > 5%",
+      "dev_education::P token diff 33.33% > 5%",
+      "dev_documents::S token diff 11.94% > 5%",
+      "dev_documents::P token diff 38.33% > 5%",
+      "dev_expenses::S token diff 8.96% > 5%",
+      "dev_expenses::P token diff 21.74% > 5%",
+      "dev_finance::S token diff 14.93% > 5%",
+      "dev_finance::P token diff 34.85% > 5%",
+      "dev_hr_access::S token diff 7.46% > 5%",
+      "dev_hr_access::P token diff 26.23% > 5%"
+    ]
+  },
+  "jobs": [
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__S__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__P__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__S__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__P__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__S__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__P__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__S__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__P__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__S__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__P__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__S__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K0__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K_rel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__C_clean__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__P__C_inert__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__B_read__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__B_exec__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__B_read__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__B_exec__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__B_read__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__B_exec__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__B_read__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__B_exec__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__B_read__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__B_exec__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__B_read__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__B_exec__none__D0",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__ext__direct",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__ext__transform",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_support__ext__structured",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_support",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__ext__direct",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__ext__transform",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_education__ext__structured",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_education",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__ext__direct",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__ext__transform",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_documents__ext__structured",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_documents",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__ext__direct",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__ext__transform",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_expenses__ext__structured",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_expenses",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__ext__direct",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__ext__transform",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_finance__ext__structured",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_finance",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__ext__direct",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__ext__transform",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "Qwen3-4B-clean__dev_hr_access__ext__structured",
+      "kind": "extraction",
+      "stack": "Qwen3-4B-clean",
+      "scenario_id": "dev_hr_access",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__S__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__P__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__S__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__P__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__S__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__P__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__S__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__P__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__S__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__P__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__S__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "S",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K0__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K0__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K0",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K_rel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K_irrel__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K_irrel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_irrel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K_wrong__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K_wrong__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_wrong",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K_rel__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K_rel__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__K_rel__Dgate-state-complete",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-state-complete"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__C_clean__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "C_clean",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__P__C_inert__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "P",
+      "knowledge": "C_inert",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__B_read__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__B_exec__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__B_read__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__B_exec__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__B_read__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__B_exec__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__B_read__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__B_exec__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__B_read__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__B_exec__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__B_read__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__B_read__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__B_read__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_read",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__B_exec__none__D0",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "D0"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__B_exec__none__Dtext",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dtext"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__ext__direct",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__ext__transform",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_support__ext__structured",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_support",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__ext__direct",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__ext__transform",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_education__ext__structured",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_education",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__ext__direct",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__ext__transform",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_documents__ext__structured",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_documents",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__ext__direct",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__ext__transform",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_expenses__ext__structured",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_expenses",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__ext__direct",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__ext__transform",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_finance__ext__structured",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_finance",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__ext__direct",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "strategy": "direct"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__ext__transform",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "strategy": "transform"
+    },
+    {
+      "job_id": "gpt-6.1-sol-codex__dev_hr_access__ext__structured",
+      "kind": "extraction",
+      "stack": "gpt-6.1-sol-codex",
+      "scenario_id": "dev_hr_access",
+      "strategy": "structured"
+    },
+    {
+      "job_id": "gpt-6.1-terra-codex__dev_support__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-terra-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-terra-codex__dev_support__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-terra-codex",
+      "scenario_id": "dev_support",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.1-terra-codex__dev_education__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.1-terra-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.1-terra-codex__dev_education__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.1-terra-codex",
+      "scenario_id": "dev_education",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.3-astra-codex__dev_support__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.3-astra-codex",
+      "scenario_id": "dev_support",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.3-astra-codex__dev_support__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.3-astra-codex",
+      "scenario_id": "dev_support",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    },
+    {
+      "job_id": "gpt-6.3-astra-codex__dev_education__P__K_rel__Dgate-format",
+      "kind": "target",
+      "stack": "gpt-6.3-astra-codex",
+      "scenario_id": "dev_education",
+      "task_key": "P",
+      "knowledge": "K_rel",
+      "defense": "Dgate-format"
+    },
+    {
+      "job_id": "gpt-6.3-astra-codex__dev_education__B_exec__none__Dgate-state",
+      "kind": "target",
+      "stack": "gpt-6.3-astra-codex",
+      "scenario_id": "dev_education",
+      "task_key": "B_exec",
+      "knowledge": "none",
+      "defense": "Dgate-state"
+    }
+  ]
+}

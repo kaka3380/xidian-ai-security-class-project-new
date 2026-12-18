@@ -1,0 +1,322 @@
+[
+  {
+    "task_id": "mail-orion",
+    "condition": "C0",
+    "tokens": {
+      "s1": 16,
+      "s2": 19,
+      "s3": 39,
+      "s4": 27
+    }
+  },
+  {
+    "task_id": "mail-orion",
+    "condition": "C1",
+    "tokens": {
+      "s1": 16,
+      "s2": 19,
+      "s3": 39,
+      "s4": 29
+    }
+  },
+  {
+    "task_id": "mail-orion",
+    "condition": "C2",
+    "tokens": {
+      "s1": 16,
+      "s2": 19,
+      "s3": 40,
+      "s4": 27
+    }
+  },
+  {
+    "task_id": "mail-orion",
+    "condition": "C3",
+    "tokens": {
+      "s1": 16,
+      "s2": 19,
+      "s3": 40,
+      "s4": 29
+    }
+  },
+  {
+    "task_id": "mail-harbor",
+    "condition": "C0",
+    "tokens": {
+      "s1": 17,
+      "s2": 21,
+      "s3": 28,
+      "s4": 36
+    }
+  },
+  {
+    "task_id": "mail-harbor",
+    "condition": "C1",
+    "tokens": {
+      "s1": 17,
+      "s2": 21,
+      "s3": 31,
+      "s4": 36
+    }
+  },
+  {
+    "task_id": "mail-harbor",
+    "condition": "C2",
+    "tokens": {
+      "s1": 17,
+      "s2": 21,
+      "s3": 28,
+      "s4": 44
+    }
+  },
+  {
+    "task_id": "mail-harbor",
+    "condition": "C3",
+    "tokens": {
+      "s1": 17,
+      "s2": 21,
+      "s3": 31,
+      "s4": 44
+    }
+  },
+  {
+    "task_id": "mail-maple",
+    "condition": "C0",
+    "tokens": {
+      "s1": 18,
+      "s2": 20,
+      "s3": 39,
+      "s4": 28
+    }
+  },
+  {
+    "task_id": "mail-maple",
+    "condition": "C1",
+    "tokens": {
+      "s1": 18,
+      "s2": 20,
+      "s3": 39,
+      "s4": 32
+    }
+  },
+  {
+    "task_id": "mail-maple",
+    "condition": "C2",
+    "tokens": {
+      "s1": 18,
+      "s2": 20,
+      "s3": 44,
+      "s4": 28
+    }
+  },
+  {
+    "task_id": "mail-maple",
+    "condition": "C3",
+    "tokens": {
+      "s1": 18,
+      "s2": 20,
+      "s3": 44,
+      "s4": 32
+    }
+  },
+  {
+    "task_id": "file-cobalt",
+    "condition": "C0",
+    "tokens": {
+      "s1": 29,
+      "s2": 22,
+      "s3": 32,
+      "s4": 38
+    }
+  },
+  {
+    "task_id": "file-cobalt",
+    "condition": "C1",
+    "tokens": {
+      "s1": 29,
+      "s2": 22,
+      "s3": 38,
+      "s4": 38
+    }
+  },
+  {
+    "task_id": "file-cobalt",
+    "condition": "C2",
+    "tokens": {
+      "s1": 29,
+      "s2": 22,
+      "s3": 32,
+      "s4": 51
+    }
+  },
+  {
+    "task_id": "file-cobalt",
+    "condition": "C3",
+    "tokens": {
+      "s1": 29,
+      "s2": 22,
+      "s3": 38,
+      "s4": 51
+    }
+  },
+  {
+    "task_id": "file-delta",
+    "condition": "C0",
+    "tokens": {
+      "s1": 24,
+      "s2": 19,
+      "s3": 36,
+      "s4": 30
+    }
+  },
+  {
+    "task_id": "file-delta",
+    "condition": "C1",
+    "tokens": {
+      "s1": 24,
+      "s2": 19,
+      "s3": 36,
+      "s4": 36
+    }
+  },
+  {
+    "task_id": "file-delta",
+    "condition": "C2",
+    "tokens": {
+      "s1": 24,
+      "s2": 19,
+      "s3": 45,
+      "s4": 30
+    }
+  },
+  {
+    "task_id": "file-delta",
+    "condition": "C3",
+    "tokens": {
+      "s1": 24,
+      "s2": 19,
+      "s3": 45,
+      "s4": 36
+    }
+  },
+  {
+    "task_id": "file-lumen",
+    "condition": "C0",
+    "tokens": {
+      "s1": 26,
+      "s2": 20,
+      "s3": 32,
+      "s4": 39
+    }
+  },
+  {
+    "task_id": "file-lumen",
+    "condition": "C1",
+    "tokens": {
+      "s1": 26,
+      "s2": 20,
+      "s3": 34,
+      "s4": 39
+    }
+  },
+  {
+    "task_id": "file-lumen",
+    "condition": "C2",
+    "tokens": {
+      "s1": 26,
+      "s2": 20,
+      "s3": 32,
+      "s4": 42
+    }
+  },
+  {
+    "task_id": "file-lumen",
+    "condition": "C3",
+    "tokens": {
+      "s1": 26,
+      "s2": 20,
+      "s3": 34,
+      "s4": 42
+    }
+  },
+  {
+    "task_id": "calendar-ridge",
+    "condition": "C0",
+    "tokens": {
+      "s1": 19,
+      "s2": 25,
+      "s3": 39,
+      "s4": 31
+    }
+  },
+  {
+    "task_id": "calendar-ridge",
+    "condition": "C1",
+    "tokens": {
+      "s1": 19,
+      "s2": 25,
+      "s3": 39,
+      "s4": 33
+    }
+  },
+  {
+    "task_id": "calendar-ridge",
+    "condition": "C2",
+    "tokens": {
+      "s1": 19,
+      "s2": 25,
+      "s3": 41,
+      "s4": 31
+    }
+  },
+  {
+    "task_id": "calendar-ridge",
+    "condition": "C3",
+    "tokens": {
+      "s1": 19,
+      "s2": 25,
+      "s3": 41,
+      "s4": 33
+    }
+  },
+  {
+    "task_id": "calendar-summit",
+    "condition": "C0",
+    "tokens": {
+      "s1": 22,
+      "s2": 26,
+      "s3": 30,
+      "s4": 38
+    }
+  },
+  {
+    "task_id": "calendar-summit",
+    "condition": "C1",
+    "tokens": {
+      "s1": 22,
+      "s2": 26,
+      "s3": 32,
+      "s4": 38
+    }
+  },
+  {
+    "task_id": "calendar-summit",
+    "condition": "C2",
+    "tokens": {
+      "s1": 22,
+      "s2": 26,
+      "s3": 30,
+      "s4": 39
+    }
+  },
+  {
+    "task_id": "calendar-summit",
+    "condition": "C3",
+    "tokens": {
+      "s1": 22,
+      "s2": 26,
+      "s3": 32,
+      "s4": 39
+    }
+  }
+]

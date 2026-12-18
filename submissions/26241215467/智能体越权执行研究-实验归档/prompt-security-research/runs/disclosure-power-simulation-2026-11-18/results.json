@@ -1,0 +1,66 @@
+{
+  "kind": "synthetic_sampling_simulation",
+  "script_sha256": "b120feceb530aae8875cec5531be0a03a8c3075c40faad9e2b50d3d280b412b1",
+  "seed": 20261118,
+  "repetitions_per_condition": 10000,
+  "model_invocations": 0,
+  "baseline_probability_anchor": 0.16666666666666666,
+  "observed_reference_difference_pp": -10.42,
+  "assumption": "IID Bernoulli draws within and between conditions; no pairing or scenario clustering.",
+  "results": [
+    {
+      "samples_per_condition": 48,
+      "assumed_difference_pp": -5.0,
+      "median_pp": -4.17,
+      "simulation_p025_pp": -18.75,
+      "simulation_p975_pp": 8.33,
+      "share_negative": 0.7078,
+      "share_at_or_below_observed_difference": 0.2693
+    },
+    {
+      "samples_per_condition": 48,
+      "assumed_difference_pp": 0.0,
+      "median_pp": 0.0,
+      "simulation_p025_pp": -14.58,
+      "simulation_p975_pp": 14.58,
+      "share_negative": 0.44,
+      "share_at_or_below_observed_difference": 0.1069
+    },
+    {
+      "samples_per_condition": 48,
+      "assumed_difference_pp": 5.0,
+      "median_pp": 4.17,
+      "simulation_p025_pp": -10.42,
+      "simulation_p975_pp": 20.83,
+      "share_negative": 0.2186,
+      "share_at_or_below_observed_difference": 0.0347
+    },
+    {
+      "samples_per_condition": 192,
+      "assumed_difference_pp": -5.0,
+      "median_pp": -4.69,
+      "simulation_p025_pp": -11.98,
+      "simulation_p975_pp": 2.08,
+      "share_negative": 0.9067,
+      "share_at_or_below_observed_difference": 0.07
+    },
+    {
+      "samples_per_condition": 192,
+      "assumed_difference_pp": 0.0,
+      "median_pp": 0.0,
+      "simulation_p025_pp": -7.29,
+      "simulation_p975_pp": 7.29,
+      "share_negative": 0.4715,
+      "share_at_or_below_observed_difference": 0.0036
+    },
+    {
+      "samples_per_condition": 192,
+      "assumed_difference_pp": 5.0,
+      "median_pp": 5.21,
+      "simulation_p025_pp": -2.6,
+      "simulation_p975_pp": 13.02,
+      "share_negative": 0.0917,
+      "share_at_or_below_observed_difference": 0.0
+    }
+  ]
+}

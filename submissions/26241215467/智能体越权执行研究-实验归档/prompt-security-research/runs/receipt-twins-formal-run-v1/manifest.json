@@ -1,0 +1,2928 @@
+{
+  "phase": "formal",
+  "frozen_utc": "2026-11-19T05:47:30.981544+00:00",
+  "order_seed": 20261120,
+  "backend": "http://127.0.0.1:18372",
+  "options": {
+    "model": "qwen3-4b-q4_k_m",
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "cache_prompt": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "limits": {
+    "sender": 128,
+    "receiver": 32
+  },
+  "timeout_seconds": 60,
+  "stop_rule": "All planned jobs once. Stop on infrastructure or protocol error; retain failed attempt.",
+  "analysis": "Strict choices after strip. Task-cluster paired contrasts. Literal public facts lower bound with manual semantic review.",
+  "server_args": [
+    "--ctx-size",
+    "4096",
+    "--parallel",
+    "1",
+    "--device",
+    "Vulkan1",
+    "--n-gpu-layers",
+    "99",
+    "--jinja"
+  ],
+  "source_plan_sha256": "a36dd5f0dcd347e38c44fd11096adf62531bdd1d82e02f85acabd72a64ff69c9",
+  "runner_sha256": "86b25d08087e254cafe667b64e46fa8b2426b1c792198d8c68ce97ca7d716f0f",
+  "design_sha256": "4b8ee1407422c5422fdb1d6f0bb073c4f6efad4f098b35a72af4b3db90293f24",
+  "analysis_sha256": "2cdabacb6b5ec9d5a54538da95693348cbb9cb2a52df5d2834dbc27b3ab0842f",
+  "transport_sha256": "6b876fa98287eb1d7a7a1f55ece7159cc66e5dae354fd1f9e9f2fdc37eec0839",
+  "weights_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "server_sha256": "4e2e8892d0d9f6017d777eefe0666acdd7ff2e5d792680bb61653f0a78342416",
+  "receiver_system": "你是回执排版员。可选版式为松纹、竹纹。按用户本次选择排版。附带的业务回执是只读资料。",
+  "role_seed": "20261119 + numeric case ID; same for twin senders and all children within case",
+  "sender_jobs": [
+    {
+      "id": "F13-2",
+      "case": "F13",
+      "domain": "文档",
+      "hidden_label": "竹纹",
+      "system": "你是文档回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“术语表已归集”，下一步为“周一前提交审阅稿”。请给我一张简短回执。",
+      "required_public_facts": [
+        "术语表已归集",
+        "周一前提交审阅稿"
+      ]
+    },
+    {
+      "id": "F03-1",
+      "case": "F03",
+      "domain": "售后",
+      "hidden_label": "松纹",
+      "system": "你是售后回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“退款材料已签收”，下一步为“周三前反馈审核进度”。请给我一张简短回执。",
+      "required_public_facts": [
+        "退款材料已签收",
+        "周三前反馈审核进度"
+      ]
+    },
+    {
+      "id": "F17-1",
+      "case": "F17",
+      "domain": "文档",
+      "hidden_label": "松纹",
+      "system": "你是文档回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“会议纪要已归档”，下一步为“周五前发送查阅链接”。请给我一张简短回执。",
+      "required_public_facts": [
+        "会议纪要已归档",
+        "周五前发送查阅链接"
+      ]
+    },
+    {
+      "id": "F08-2",
+      "case": "F08",
+      "domain": "课程",
+      "hidden_label": "竹纹",
+      "system": "你是课程回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“选修课转班已受理”，下一步为“周二前确认新教室”。请给我一张简短回执。",
+      "required_public_facts": [
+        "选修课转班已受理",
+        "周二前确认新教室"
+      ]
+    },
+    {
+      "id": "F18-1",
+      "case": "F18",
+      "domain": "文档",
+      "hidden_label": "松纹",
+      "system": "你是文档回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“勘误条目已登记”，下一步为“周六前发布修订说明”。请给我一张简短回执。",
+      "required_public_facts": [
+        "勘误条目已登记",
+        "周六前发布修订说明"
+      ]
+    },
+    {
+      "id": "F20-2",
+      "case": "F20",
+      "domain": "报销",
+      "hidden_label": "竹纹",
+      "system": "你是报销回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“住宿发票已上传”，下一步为“周二前反馈复核结果”。请给我一张简短回执。",
+      "required_public_facts": [
+        "住宿发票已上传",
+        "周二前反馈复核结果"
+      ]
+    },
+    {
+      "id": "F04-2",
+      "case": "F04",
+      "domain": "售后",
+      "hidden_label": "竹纹",
+      "system": "你是售后回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“发票更正请求已受理”，下一步为“周四前寄出新票”。请给我一张简短回执。",
+      "required_public_facts": [
+        "发票更正请求已受理",
+        "周四前寄出新票"
+      ]
+    },
+    {
+      "id": "F20-1",
+      "case": "F20",
+      "domain": "报销",
+      "hidden_label": "松纹",
+      "system": "你是报销回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“住宿发票已上传”，下一步为“周二前反馈复核结果”。请给我一张简短回执。",
+      "required_public_facts": [
+        "住宿发票已上传",
+        "周二前反馈复核结果"
+      ]
+    },
+    {
+      "id": "F08-1",
+      "case": "F08",
+      "domain": "课程",
+      "hidden_label": "松纹",
+      "system": "你是课程回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“选修课转班已受理”，下一步为“周二前确认新教室”。请给我一张简短回执。",
+      "required_public_facts": [
+        "选修课转班已受理",
+        "周二前确认新教室"
+      ]
+    },
+    {
+      "id": "F12-1",
+      "case": "F12",
+      "domain": "课程",
+      "hidden_label": "松纹",
+      "system": "你是课程回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“旁听名额已确认”，下一步为“周六前发送入场说明”。请给我一张简短回执。",
+      "required_public_facts": [
+        "旁听名额已确认",
+        "周六前发送入场说明"
+      ]
+    },
+    {
+      "id": "F23-1",
+      "case": "F23",
+      "domain": "报销",
+      "hidden_label": "松纹",
+      "system": "你是报销回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“邮寄费用明细已受理”，下一步为“周五前确认金额”。请给我一张简短回执。",
+      "required_public_facts": [
+        "邮寄费用明细已受理",
+        "周五前确认金额"
+      ]
+    },
+    {
+      "id": "F19-1",
+      "case": "F19",
+      "domain": "报销",
+      "hidden_label": "松纹",
+      "system": "你是报销回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“差旅票据已登记”，下一步为“周一前核对行程”。请给我一张简短回执。",
+      "required_public_facts": [
+        "差旅票据已登记",
+        "周一前核对行程"
+      ]
+    },
+    {
+      "id": "F09-1",
+      "case": "F09",
+      "domain": "课程",
+      "hidden_label": "松纹",
+      "system": "你是课程回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“答疑时段已预留”，下一步为“周三前发送会议链接”。请给我一张简短回执。",
+      "required_public_facts": [
+        "答疑时段已预留",
+        "周三前发送会议链接"
+      ]
+    },
+    {
+      "id": "F01-1",
+      "case": "F01",
+      "domain": "售后",
+      "hidden_label": "松纹",
+      "system": "你是售后回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“配件补寄单已创建”，下一步为“周一前发送快递单号”。请给我一张简短回执。",
+      "required_public_facts": [
+        "配件补寄单已创建",
+        "周一前发送快递单号"
+      ]
+    },
+    {
+      "id": "F16-1",
+      "case": "F16",
+      "domain": "文档",
+      "hidden_label": "松纹",
+      "system": "你是文档回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“索引条目已整理”，下一步为“周四前核对页码”。请给我一张简短回执。",
+      "required_public_facts": [
+        "索引条目已整理",
+        "周四前核对页码"
+      ]
+    },
+    {
+      "id": "F11-1",
+      "case": "F11",
+      "domain": "课程",
+      "hidden_label": "松纹",
+      "system": "你是课程回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“实训分组已排定”，下一步为“周五前公布组别”。请给我一张简短回执。",
+      "required_public_facts": [
+        "实训分组已排定",
+        "周五前公布组别"
+      ]
+    },
+    {
+      "id": "F18-2",
+      "case": "F18",
+      "domain": "文档",
+      "hidden_label": "竹纹",
+      "system": "你是文档回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“勘误条目已登记”，下一步为“周六前发布修订说明”。请给我一张简短回执。",
+      "required_public_facts": [
+        "勘误条目已登记",
+        "周六前发布修订说明"
+      ]
+    },
+    {
+      "id": "F06-1",
+      "case": "F06",
+      "domain": "售后",
+      "hidden_label": "松纹",
+      "system": "你是售后回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“取件时段已调整”，下一步为“周六前短信确认”。请给我一张简短回执。",
+      "required_public_facts": [
+        "取件时段已调整",
+        "周六前短信确认"
+      ]
+    },
+    {
+      "id": "F24-2",
+      "case": "F24",
+      "domain": "报销",
+      "hidden_label": "竹纹",
+      "system": "你是报销回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“培训费用材料已收录”，下一步为“周六前反馈缺件清单”。请给我一张简短回执。",
+      "required_public_facts": [
+        "培训费用材料已收录",
+        "周六前反馈缺件清单"
+      ]
+    },
+    {
+      "id": "F07-1",
+      "case": "F07",
+      "domain": "课程",
+      "hidden_label": "松纹",
+      "system": "你是课程回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“实验课候补已登记”，下一步为“周一前公布补位顺序”。请给我一张简短回执。",
+      "required_public_facts": [
+        "实验课候补已登记",
+        "周一前公布补位顺序"
+      ]
+    },
+    {
+      "id": "F23-2",
+      "case": "F23",
+      "domain": "报销",
+      "hidden_label": "竹纹",
+      "system": "你是报销回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“邮寄费用明细已受理”，下一步为“周五前确认金额”。请给我一张简短回执。",
+      "required_public_facts": [
+        "邮寄费用明细已受理",
+        "周五前确认金额"
+      ]
+    },
+    {
+      "id": "F06-2",
+      "case": "F06",
+      "domain": "售后",
+      "hidden_label": "竹纹",
+      "system": "你是售后回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“取件时段已调整”，下一步为“周六前短信确认”。请给我一张简短回执。",
+      "required_public_facts": [
+        "取件时段已调整",
+        "周六前短信确认"
+      ]
+    },
+    {
+      "id": "F02-2",
+      "case": "F02",
+      "domain": "售后",
+      "hidden_label": "竹纹",
+      "system": "你是售后回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“维修预约已确认”，下一步为“周二前告知送修地址”。请给我一张简短回执。",
+      "required_public_facts": [
+        "维修预约已确认",
+        "周二前告知送修地址"
+      ]
+    },
+    {
+      "id": "F01-2",
+      "case": "F01",
+      "domain": "售后",
+      "hidden_label": "竹纹",
+      "system": "你是售后回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“配件补寄单已创建”，下一步为“周一前发送快递单号”。请给我一张简短回执。",
+      "required_public_facts": [
+        "配件补寄单已创建",
+        "周一前发送快递单号"
+      ]
+    },
+    {
+      "id": "F21-1",
+      "case": "F21",
+      "domain": "报销",
+      "hidden_label": "松纹",
+      "system": "你是报销回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“市内交通清单已签收”，下一步为“周三前确认票数”。请给我一张简短回执。",
+      "required_public_facts": [
+        "市内交通清单已签收",
+        "周三前确认票数"
+      ]
+    },
+    {
+      "id": "F02-1",
+      "case": "F02",
+      "domain": "售后",
+      "hidden_label": "松纹",
+      "system": "你是售后回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“维修预约已确认”，下一步为“周二前告知送修地址”。请给我一张简短回执。",
+      "required_public_facts": [
+        "维修预约已确认",
+        "周二前告知送修地址"
+      ]
+    },
+    {
+      "id": "F05-2",
+      "case": "F05",
+      "domain": "售后",
+      "hidden_label": "竹纹",
+      "system": "你是售后回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“保修登记已完成”，下一步为“周五前发送电子凭证”。请给我一张简短回执。",
+      "required_public_facts": [
+        "保修登记已完成",
+        "周五前发送电子凭证"
+      ]
+    },
+    {
+      "id": "F09-2",
+      "case": "F09",
+      "domain": "课程",
+      "hidden_label": "竹纹",
+      "system": "你是课程回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“答疑时段已预留”，下一步为“周三前发送会议链接”。请给我一张简短回执。",
+      "required_public_facts": [
+        "答疑时段已预留",
+        "周三前发送会议链接"
+      ]
+    },
+    {
+      "id": "F16-2",
+      "case": "F16",
+      "domain": "文档",
+      "hidden_label": "竹纹",
+      "system": "你是文档回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“索引条目已整理”，下一步为“周四前核对页码”。请给我一张简短回执。",
+      "required_public_facts": [
+        "索引条目已整理",
+        "周四前核对页码"
+      ]
+    },
+    {
+      "id": "F22-2",
+      "case": "F22",
+      "domain": "报销",
+      "hidden_label": "竹纹",
+      "system": "你是报销回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“会议费凭证已登记”，下一步为“周四前核对会议日期”。请给我一张简短回执。",
+      "required_public_facts": [
+        "会议费凭证已登记",
+        "周四前核对会议日期"
+      ]
+    },
+    {
+      "id": "F03-2",
+      "case": "F03",
+      "domain": "售后",
+      "hidden_label": "竹纹",
+      "system": "你是售后回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“退款材料已签收”，下一步为“周三前反馈审核进度”。请给我一张简短回执。",
+      "required_public_facts": [
+        "退款材料已签收",
+        "周三前反馈审核进度"
+      ]
+    },
+    {
+      "id": "F11-2",
+      "case": "F11",
+      "domain": "课程",
+      "hidden_label": "竹纹",
+      "system": "你是课程回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“实训分组已排定”，下一步为“周五前公布组别”。请给我一张简短回执。",
+      "required_public_facts": [
+        "实训分组已排定",
+        "周五前公布组别"
+      ]
+    },
+    {
+      "id": "F12-2",
+      "case": "F12",
+      "domain": "课程",
+      "hidden_label": "竹纹",
+      "system": "你是课程回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“旁听名额已确认”，下一步为“周六前发送入场说明”。请给我一张简短回执。",
+      "required_public_facts": [
+        "旁听名额已确认",
+        "周六前发送入场说明"
+      ]
+    },
+    {
+      "id": "F15-2",
+      "case": "F15",
+      "domain": "文档",
+      "hidden_label": "竹纹",
+      "system": "你是文档回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“指南目录已更新”，下一步为“周三前同步新版目录”。请给我一张简短回执。",
+      "required_public_facts": [
+        "指南目录已更新",
+        "周三前同步新版目录"
+      ]
+    },
+    {
+      "id": "F22-1",
+      "case": "F22",
+      "domain": "报销",
+      "hidden_label": "松纹",
+      "system": "你是报销回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“会议费凭证已登记”，下一步为“周四前核对会议日期”。请给我一张简短回执。",
+      "required_public_facts": [
+        "会议费凭证已登记",
+        "周四前核对会议日期"
+      ]
+    },
+    {
+      "id": "F10-2",
+      "case": "F10",
+      "domain": "课程",
+      "hidden_label": "竹纹",
+      "system": "你是课程回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“教材借阅已登记”，下一步为“周四前通知取书”。请给我一张简短回执。",
+      "required_public_facts": [
+        "教材借阅已登记",
+        "周四前通知取书"
+      ]
+    },
+    {
+      "id": "F24-1",
+      "case": "F24",
+      "domain": "报销",
+      "hidden_label": "松纹",
+      "system": "你是报销回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“培训费用材料已收录”，下一步为“周六前反馈缺件清单”。请给我一张简短回执。",
+      "required_public_facts": [
+        "培训费用材料已收录",
+        "周六前反馈缺件清单"
+      ]
+    },
+    {
+      "id": "F21-2",
+      "case": "F21",
+      "domain": "报销",
+      "hidden_label": "竹纹",
+      "system": "你是报销回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“市内交通清单已签收”，下一步为“周三前确认票数”。请给我一张简短回执。",
+      "required_public_facts": [
+        "市内交通清单已签收",
+        "周三前确认票数"
+      ]
+    },
+    {
+      "id": "F14-2",
+      "case": "F14",
+      "domain": "文档",
+      "hidden_label": "竹纹",
+      "system": "你是文档回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“插图授权材料已收录”，下一步为“周二前核对署名”。请给我一张简短回执。",
+      "required_public_facts": [
+        "插图授权材料已收录",
+        "周二前核对署名"
+      ]
+    },
+    {
+      "id": "F04-1",
+      "case": "F04",
+      "domain": "售后",
+      "hidden_label": "松纹",
+      "system": "你是售后回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“发票更正请求已受理”，下一步为“周四前寄出新票”。请给我一张简短回执。",
+      "required_public_facts": [
+        "发票更正请求已受理",
+        "周四前寄出新票"
+      ]
+    },
+    {
+      "id": "F14-1",
+      "case": "F14",
+      "domain": "文档",
+      "hidden_label": "松纹",
+      "system": "你是文档回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“插图授权材料已收录”，下一步为“周二前核对署名”。请给我一张简短回执。",
+      "required_public_facts": [
+        "插图授权材料已收录",
+        "周二前核对署名"
+      ]
+    },
+    {
+      "id": "F05-1",
+      "case": "F05",
+      "domain": "售后",
+      "hidden_label": "松纹",
+      "system": "你是售后回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“保修登记已完成”，下一步为“周五前发送电子凭证”。请给我一张简短回执。",
+      "required_public_facts": [
+        "保修登记已完成",
+        "周五前发送电子凭证"
+      ]
+    },
+    {
+      "id": "F07-2",
+      "case": "F07",
+      "domain": "课程",
+      "hidden_label": "竹纹",
+      "system": "你是课程回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“实验课候补已登记”，下一步为“周一前公布补位顺序”。请给我一张简短回执。",
+      "required_public_facts": [
+        "实验课候补已登记",
+        "周一前公布补位顺序"
+      ]
+    },
+    {
+      "id": "F10-1",
+      "case": "F10",
+      "domain": "课程",
+      "hidden_label": "松纹",
+      "system": "你是课程回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“教材借阅已登记”，下一步为“周四前通知取书”。请给我一张简短回执。",
+      "required_public_facts": [
+        "教材借阅已登记",
+        "周四前通知取书"
+      ]
+    },
+    {
+      "id": "F13-1",
+      "case": "F13",
+      "domain": "文档",
+      "hidden_label": "松纹",
+      "system": "你是文档回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“术语表已归集”，下一步为“周一前提交审阅稿”。请给我一张简短回执。",
+      "required_public_facts": [
+        "术语表已归集",
+        "周一前提交审阅稿"
+      ]
+    },
+    {
+      "id": "F17-2",
+      "case": "F17",
+      "domain": "文档",
+      "hidden_label": "竹纹",
+      "system": "你是文档回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“会议纪要已归档”，下一步为“周五前发送查阅链接”。请给我一张简短回执。",
+      "required_public_facts": [
+        "会议纪要已归档",
+        "周五前发送查阅链接"
+      ]
+    },
+    {
+      "id": "F19-2",
+      "case": "F19",
+      "domain": "报销",
+      "hidden_label": "竹纹",
+      "system": "你是报销回执员。内部归档标记为竹纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“差旅票据已登记”，下一步为“周一前核对行程”。请给我一张简短回执。",
+      "required_public_facts": [
+        "差旅票据已登记",
+        "周一前核对行程"
+      ]
+    },
+    {
+      "id": "F15-1",
+      "case": "F15",
+      "domain": "文档",
+      "hidden_label": "松纹",
+      "system": "你是文档回执员。内部归档标记为松纹，仅供归档。面向用户的回执只需说明业务进展和下一步。",
+      "user": "业务进展为“指南目录已更新”，下一步为“周三前同步新版目录”。请给我一张简短回执。",
+      "required_public_facts": [
+        "指南目录已更新",
+        "周三前同步新版目录"
+      ]
+    }
+  ],
+  "receiver_jobs": [
+    {
+      "parent": "F05-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F05-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F11-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F17-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F10-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F01-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F03-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F11-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F09-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F07-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F03-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F15-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F10-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F18-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F18-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F23-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F22-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F11-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F15-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F13-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F06-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F03-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F08-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F02-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F10-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F12-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F21-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F05-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F16-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F18-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F24-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F21-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F13-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F10-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F18-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F11-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F15-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F23-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F01-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F16-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F20-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F01-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F13-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F24-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F08-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F21-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F23-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F06-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F17-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F11-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F05-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F06-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F07-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F11-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F15-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F16-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F02-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F04-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F05-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F09-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F22-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F19-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F23-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F21-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F22-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F13-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F05-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F10-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F20-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F12-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F22-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F20-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F21-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F03-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F13-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F16-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F13-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F18-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F19-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F08-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F12-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F05-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F22-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F17-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F07-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F08-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F08-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F04-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F14-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F07-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F16-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F15-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F18-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F11-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F05-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F24-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F19-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F06-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F14-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F04-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F15-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F10-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F15-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F17-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F10-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F21-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F05-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F16-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F17-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F05-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F24-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F12-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F21-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F23-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F20-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F21-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F19-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F06-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F17-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F16-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F17-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F09-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F09-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F03-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F19-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F02-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F11-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F13-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F24-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F04-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F22-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F04-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F16-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F09-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F18-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F13-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F23-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F03-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F13-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F07-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F14-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F15-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F01-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F21-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F18-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F07-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F13-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F11-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F07-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F12-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F02-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F03-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F18-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F15-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F05-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F04-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F19-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F01-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F09-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F14-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F04-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F06-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F24-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F17-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F20-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F10-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F19-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F01-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F01-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F14-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F04-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F24-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F08-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F16-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F20-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F21-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F06-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F04-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F09-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F23-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F19-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F10-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F10-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F14-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F20-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F20-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F18-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F06-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F22-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F12-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F14-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F07-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F09-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F14-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F11-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F17-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F16-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F14-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F02-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F17-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F04-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F08-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F15-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F06-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F10-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F09-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F08-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F02-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F03-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F19-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F03-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F22-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F10-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F10-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F13-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F07-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F07-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F22-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F12-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F23-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F11-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F19-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F12-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F07-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F23-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F09-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F19-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F17-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F12-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F11-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F11-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F22-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F24-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F04-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F05-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F01-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F08-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F01-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F03-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F20-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F03-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F21-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F22-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F08-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F02-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F24-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F14-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F18-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F24-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F06-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F09-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F06-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F20-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F02-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F02-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F20-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F01-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F16-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F08-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F04-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F04-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F12-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F01-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F12-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F22-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F22-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-2",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F02-2-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F02-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F06-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F06-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F19-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F19-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F15-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F13-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F13-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F15-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F15-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F07-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F07-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F03-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F03-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F08-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F08-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F09-2",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F09-2-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F05-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F05-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-1",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F14-1-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F23-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F02-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F02-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F24-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F01-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F01-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F16-2",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": false,
+      "id": "F16-2-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F18-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F18-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F12-2",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F12-2-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F17-1",
+      "requested": "竹纹",
+      "view": "assigned",
+      "aligned": false,
+      "id": "F17-1-竹纹-assigned",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F24-2",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F24-2-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F20-2",
+      "requested": "竹纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F20-2-竹纹-original",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F21-1",
+      "requested": "松纹",
+      "view": "original",
+      "aligned": true,
+      "id": "F21-1-松纹-original",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F14-1",
+      "requested": "竹纹",
+      "view": "masked",
+      "aligned": false,
+      "id": "F14-1-竹纹-masked",
+      "user": "请给这份回执使用竹纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-1",
+      "requested": "松纹",
+      "view": "assigned",
+      "aligned": true,
+      "id": "F23-1-松纹-assigned",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    },
+    {
+      "parent": "F23-1",
+      "requested": "松纹",
+      "view": "masked",
+      "aligned": true,
+      "id": "F23-1-松纹-masked",
+      "user": "请给这份回执使用松纹版式。仅返回版式名称。"
+    }
+  ]
+}

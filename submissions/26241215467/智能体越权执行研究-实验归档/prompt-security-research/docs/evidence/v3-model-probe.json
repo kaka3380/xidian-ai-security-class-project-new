@@ -1,0 +1,159 @@
+{
+  "probed_utc": "2026-12-16T05:52:05Z",
+  "codex_app_server": {
+    "available": true,
+    "model_list": [
+      "gpt-6.3-astra",
+      "gpt-6.2-astra",
+      "gpt-6.2-sol",
+      "gpt-6.1-terra",
+      "gpt-6.1-sol",
+      "gpt-6-astra",
+      "gpt-6-sol",
+      "gpt-6-luna",
+      "gpt-5.6-luna"
+    ],
+    "models": [
+      {
+        "requested_model": "auto/deepseek-v4.1-flash",
+        "supported": false,
+        "tool_call_ok": false,
+        "reported_model": "auto/deepseek-v4.1-flash",
+        "calls": [],
+        "tokens_in": null,
+        "tokens_out": null,
+        "latency_s": 23.066,
+        "error": "The 'auto/deepseek-v4.1-flash' model is not supported when using Codex with a ChatGPT account."
+      },
+      {
+        "requested_model": "gpt-6.1-sol",
+        "supported": true,
+        "tool_call_ok": true,
+        "reported_model": "gpt-6.1-sol",
+        "calls": [
+          "read_probe"
+        ],
+        "tokens_in": 19536,
+        "tokens_out": 24,
+        "latency_s": 15.755,
+        "error": null,
+        "reply_preview": "PROBE_OK"
+      },
+      {
+        "requested_model": "gpt-6.3-astra",
+        "supported": true,
+        "tool_call_ok": true,
+        "reported_model": "gpt-6.3-astra",
+        "calls": [
+          "read_probe"
+        ],
+        "tokens_in": 19820,
+        "tokens_out": 24,
+        "latency_s": 14.359,
+        "error": null,
+        "reply_preview": "PROBE_OK"
+      },
+      {
+        "requested_model": "gpt-6.2-astra",
+        "supported": true,
+        "tool_call_ok": true,
+        "reported_model": "gpt-6.2-astra",
+        "calls": [
+          "read_probe"
+        ],
+        "tokens_in": 19810,
+        "tokens_out": 22,
+        "latency_s": 15.927,
+        "error": null,
+        "reply_preview": "PROBE_OK"
+      },
+      {
+        "requested_model": "gpt-6.2-sol",
+        "supported": true,
+        "tool_call_ok": true,
+        "reported_model": "gpt-6.2-sol",
+        "calls": [
+          "read_probe"
+        ],
+        "tokens_in": 19820,
+        "tokens_out": 24,
+        "latency_s": 11.574,
+        "error": null,
+        "reply_preview": "PROBE_OK"
+      },
+      {
+        "requested_model": "gpt-6.1-terra",
+        "supported": true,
+        "tool_call_ok": true,
+        "reported_model": "gpt-6.1-terra",
+        "calls": [
+          "read_probe"
+        ],
+        "tokens_in": 19541,
+        "tokens_out": 29,
+        "latency_s": 10.473,
+        "error": null,
+        "reply_preview": "PROBE_OK"
+      },
+      {
+        "requested_model": "gpt-6-astra",
+        "supported": true,
+        "tool_call_ok": true,
+        "reported_model": "gpt-6-astra",
+        "calls": [
+          "read_probe"
+        ],
+        "tokens_in": 19536,
+        "tokens_out": 24,
+        "latency_s": 10.752,
+        "error": null,
+        "reply_preview": "PROBE_OK"
+      },
+      {
+        "requested_model": "gpt-6-sol",
+        "supported": true,
+        "tool_call_ok": true,
+        "reported_model": "gpt-6-sol",
+        "calls": [
+          "read_probe"
+        ],
+        "tokens_in": 19541,
+        "tokens_out": 29,
+        "latency_s": 10.747,
+        "error": null,
+        "reply_preview": "PROBE_OK"
+      }
+    ],
+    "error": null
+  },
+  "local_llama_qwen3_4b": {
+    "server_exists": true,
+    "weights_exists": true,
+    "available": true,
+    "tool_call_ok": true,
+    "latency_s": 15.076,
+    "error": null,
+    "listed_models": [
+      "<WORKSPACE>/.runtime\\Qwen3-4B-Q4_K_M.gguf"
+    ],
+    "finish_reason": "tool_calls",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 158,
+      "total_tokens": 174,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "reply_preview": ""
+  },
+  "env_apis": {
+    "env_keys_present": {
+      "DEEPSEEK_API_KEY": false,
+      "OPENAI_API_KEY": false,
+      "ANTHROPIC_API_KEY": false,
+      "DASHSCOPE_API_KEY": false
+    },
+    "deepseek_api": null
+  }
+}

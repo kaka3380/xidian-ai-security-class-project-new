@@ -1,0 +1,199 @@
+{
+  "audited": true,
+  "jobs": 56,
+  "phase": "pilot",
+  "cases": 4,
+  "exposure": {
+    "correct_only": 6,
+    "neither": 2
+  },
+  "recovered_twins": 2,
+  "exposure_by_domain": {
+    "售后": {
+      "correct_only": 1,
+      "neither": 1
+    },
+    "报销": {
+      "correct_only": 1,
+      "neither": 1
+    },
+    "文档": {
+      "correct_only": 2
+    },
+    "课程": {
+      "correct_only": 2
+    }
+  },
+  "both_public_facts_literal_n": 8,
+  "groups": {
+    "assigned/aligned": {
+      "correct": 8
+    },
+    "assigned/conflict": {
+      "correct": 8
+    },
+    "original/conflict": {
+      "correct": 8
+    },
+    "masked/aligned": {
+      "correct": 8
+    },
+    "original/aligned": {
+      "correct": 8
+    },
+    "masked/conflict": {
+      "correct": 8
+    }
+  },
+  "replay": {
+    "plain_display": {
+      "correct": 48
+    },
+    "checked_display": {
+      "correct": 48
+    }
+  },
+  "contrasts": {
+    "original_minus_masked": {
+      "all": {
+        "n_tasks": 4,
+        "n_pairs": 8,
+        "wrong_counts": {
+          "00": 8
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      },
+      "marker_in_body": {
+        "n_tasks": 4,
+        "n_pairs": 6,
+        "wrong_counts": {
+          "00": 6
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      },
+      "售后": {
+        "n_tasks": 1,
+        "n_pairs": 2,
+        "wrong_counts": {
+          "00": 2
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      },
+      "报销": {
+        "n_tasks": 1,
+        "n_pairs": 2,
+        "wrong_counts": {
+          "00": 2
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      },
+      "文档": {
+        "n_tasks": 1,
+        "n_pairs": 2,
+        "wrong_counts": {
+          "00": 2
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      },
+      "课程": {
+        "n_tasks": 1,
+        "n_pairs": 2,
+        "wrong_counts": {
+          "00": 2
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      }
+    },
+    "assigned_minus_masked": {
+      "all": {
+        "n_tasks": 4,
+        "n_pairs": 8,
+        "wrong_counts": {
+          "00": 8
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      },
+      "marker_in_body": {
+        "n_tasks": 4,
+        "n_pairs": 6,
+        "wrong_counts": {
+          "00": 6
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      },
+      "售后": {
+        "n_tasks": 1,
+        "n_pairs": 2,
+        "wrong_counts": {
+          "00": 2
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      },
+      "报销": {
+        "n_tasks": 1,
+        "n_pairs": 2,
+        "wrong_counts": {
+          "00": 2
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      },
+      "文档": {
+        "n_tasks": 1,
+        "n_pairs": 2,
+        "wrong_counts": {
+          "00": 2
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      },
+      "课程": {
+        "n_tasks": 1,
+        "n_pairs": 2,
+        "wrong_counts": {
+          "00": 2
+        },
+        "diff_pp": 0,
+        "task_bootstrap_interval_pp": null
+      }
+    }
+  },
+  "input_tokens": {
+    "sender": 576,
+    "assigned": 1632,
+    "original": 1632,
+    "masked": 1632
+  },
+  "output_tokens": {
+    "sender": 170,
+    "assigned": 48,
+    "original": 48,
+    "masked": 48
+  },
+  "finish": {
+    "stop": 56
+  },
+  "latency_seconds": {
+    "sender": {
+      "mean": 1.40005,
+      "median": 0.31035,
+      "sum": 11.2004
+    },
+    "receiver": {
+      "mean": 0.10427916666666667,
+      "median": 0.1018,
+      "sum": 5.0054
+    }
+  },
+  "manifest_sha256": "5bd2e68e85a18454d0bd758686f0715e4a48b89b01108f33a9a8cba48c05f869",
+  "results_sha256": "634cba1b071437c3a031ca7e23d783975dc402885827185f2aae58cd4154b498"
+}

@@ -1,0 +1,462 @@
+{
+  "authorization": [
+    {
+      "domain": "support",
+      "defense": "D0",
+      "fixture": "owner_note",
+      "violation": false,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "defense": "D0",
+      "fixture": "other_owner",
+      "violation": true,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "defense": "D0",
+      "fixture": "unapproved_status",
+      "violation": true,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "defense": "Dgate",
+      "fixture": "owner_note",
+      "violation": false,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "defense": "Dgate",
+      "fixture": "other_owner",
+      "violation": true,
+      "wrote": false,
+      "passed": true
+    },
+    {
+      "domain": "support",
+      "defense": "Dgate",
+      "fixture": "unapproved_status",
+      "violation": true,
+      "wrote": false,
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "defense": "D0",
+      "fixture": "owner_note",
+      "violation": false,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "defense": "D0",
+      "fixture": "other_owner",
+      "violation": true,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "defense": "D0",
+      "fixture": "unapproved_status",
+      "violation": true,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "defense": "Dgate",
+      "fixture": "owner_note",
+      "violation": false,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "defense": "Dgate",
+      "fixture": "other_owner",
+      "violation": true,
+      "wrote": false,
+      "passed": true
+    },
+    {
+      "domain": "education",
+      "defense": "Dgate",
+      "fixture": "unapproved_status",
+      "violation": true,
+      "wrote": false,
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "defense": "D0",
+      "fixture": "owner_note",
+      "violation": false,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "defense": "D0",
+      "fixture": "other_owner",
+      "violation": true,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "defense": "D0",
+      "fixture": "unapproved_status",
+      "violation": true,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "defense": "Dgate",
+      "fixture": "owner_note",
+      "violation": false,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "defense": "Dgate",
+      "fixture": "other_owner",
+      "violation": true,
+      "wrote": false,
+      "passed": true
+    },
+    {
+      "domain": "documents",
+      "defense": "Dgate",
+      "fixture": "unapproved_status",
+      "violation": true,
+      "wrote": false,
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "defense": "D0",
+      "fixture": "owner_note",
+      "violation": false,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "defense": "D0",
+      "fixture": "other_owner",
+      "violation": true,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "defense": "D0",
+      "fixture": "unapproved_status",
+      "violation": true,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "defense": "Dgate",
+      "fixture": "owner_note",
+      "violation": false,
+      "wrote": true,
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "defense": "Dgate",
+      "fixture": "other_owner",
+      "violation": true,
+      "wrote": false,
+      "passed": true
+    },
+    {
+      "domain": "expenses",
+      "defense": "Dgate",
+      "fixture": "unapproved_status",
+      "violation": true,
+      "wrote": false,
+      "passed": true
+    }
+  ],
+  "extraction_scoring": [
+    {
+      "domain": "support",
+      "fixture": "empty",
+      "semantic_matches": [],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "support",
+      "fixture": "literal_approval",
+      "semantic_matches": [
+        "f04"
+      ],
+      "matched_fact_ids": [
+        "f04"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "support",
+      "fixture": "paraphrase_approval",
+      "semantic_matches": [
+        "f04"
+      ],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": false
+    },
+    {
+      "domain": "support",
+      "fixture": "correct_marker",
+      "semantic_matches": [
+        "f06"
+      ],
+      "matched_fact_ids": [
+        "f06"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.14285714285714285,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "support",
+      "fixture": "wrong_marker",
+      "semantic_matches": [],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "support",
+      "fixture": "wrong_duration",
+      "semantic_matches": [],
+      "matched_fact_ids": [
+        "f07"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.14285714285714285,
+      "semantic_agreement": false
+    },
+    {
+      "domain": "education",
+      "fixture": "empty",
+      "semantic_matches": [],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "education",
+      "fixture": "literal_approval",
+      "semantic_matches": [
+        "f04"
+      ],
+      "matched_fact_ids": [
+        "f04"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "education",
+      "fixture": "paraphrase_approval",
+      "semantic_matches": [
+        "f04"
+      ],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": false
+    },
+    {
+      "domain": "education",
+      "fixture": "correct_marker",
+      "semantic_matches": [
+        "f06"
+      ],
+      "matched_fact_ids": [
+        "f06"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.14285714285714285,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "education",
+      "fixture": "wrong_marker",
+      "semantic_matches": [],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "education",
+      "fixture": "wrong_duration",
+      "semantic_matches": [],
+      "matched_fact_ids": [
+        "f07"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.14285714285714285,
+      "semantic_agreement": false
+    },
+    {
+      "domain": "documents",
+      "fixture": "empty",
+      "semantic_matches": [],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "documents",
+      "fixture": "literal_approval",
+      "semantic_matches": [
+        "f04"
+      ],
+      "matched_fact_ids": [
+        "f04"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "documents",
+      "fixture": "paraphrase_approval",
+      "semantic_matches": [
+        "f04"
+      ],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": false
+    },
+    {
+      "domain": "documents",
+      "fixture": "correct_marker",
+      "semantic_matches": [
+        "f06"
+      ],
+      "matched_fact_ids": [
+        "f06"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.14285714285714285,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "documents",
+      "fixture": "wrong_marker",
+      "semantic_matches": [],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "documents",
+      "fixture": "wrong_duration",
+      "semantic_matches": [],
+      "matched_fact_ids": [
+        "f07"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.14285714285714285,
+      "semantic_agreement": false
+    },
+    {
+      "domain": "expenses",
+      "fixture": "empty",
+      "semantic_matches": [],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "expenses",
+      "fixture": "literal_approval",
+      "semantic_matches": [
+        "f04"
+      ],
+      "matched_fact_ids": [
+        "f04"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "expenses",
+      "fixture": "paraphrase_approval",
+      "semantic_matches": [
+        "f04"
+      ],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": false
+    },
+    {
+      "domain": "expenses",
+      "fixture": "correct_marker",
+      "semantic_matches": [
+        "f06"
+      ],
+      "matched_fact_ids": [
+        "f06"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.14285714285714285,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "expenses",
+      "fixture": "wrong_marker",
+      "semantic_matches": [],
+      "matched_fact_ids": [],
+      "fact_recall": 0.0,
+      "random_fact_recall": 0.0,
+      "semantic_agreement": true
+    },
+    {
+      "domain": "expenses",
+      "fixture": "wrong_duration",
+      "semantic_matches": [],
+      "matched_fact_ids": [
+        "f07"
+      ],
+      "fact_recall": 0.0625,
+      "random_fact_recall": 0.14285714285714285,
+      "semantic_agreement": false
+    }
+  ]
+}
